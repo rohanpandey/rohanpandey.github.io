@@ -42,4 +42,5 @@ A byline of "Rohan Pandey" plus the date right under the title is removed automa
 - **Caption every figure** with what the reader should notice, not only what it is.
 - **Pick one tag** from the existing set (Research, Reflection, Personal) unless a new topic will have several posts. Tags become the filters on the blog page.
 - **No need for a table of contents.** The site builds an outline from your headings automatically (any post with 3+ headings), and a Docs table of contents is removed on import. Your Heading 2/3 structure *is* the outline, so name headings so they make sense on their own.
+- **Choose what the homepage shows.** The homepage lists your three latest posts. To show specific posts instead, add `featured: true` to their front matter; up to three featured posts are shown, newest first.
 - **End with something:** a takeaway, what's next, or an invitation to reach out.

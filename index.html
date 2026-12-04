@@ -76,6 +76,24 @@ image: /images/rohan.jpg
   </ol>
 </section>
 
+<section id="writing">
+  <h2 class="section-title">Writing</h2>
+  {%- assign featured = site.posts | where: "featured", true -%}
+  {%- if featured.size > 0 %}{% assign shown = featured %}{% else %}{% assign shown = site.posts | slice: 0, 3 %}{% endif %}
+  <ul class="rows">
+    {%- for post in shown limit: 3 %}
+    <li class="row">
+      <div class="row-date">{{ post.date | date: "%b %Y" }}</div>
+      <div>
+        <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        {% if post.description %}<p class="post-excerpt">{{ post.description }}</p>{% endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+  <p class="more-link"><a href="{{ '/blog/' | relative_url }}">All posts</a></p>
+</section>
+
 <section id="experience">
   <h2 class="section-title">Experience</h2>
   <ul class="rows">

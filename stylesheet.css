@@ -637,3 +637,7 @@ section.first { margin-top: 0; }
 /* Named projects under each research direction */
 .interests .projects { display: block; margin-top: .15em; }
 .interests .projects .sep { color: var(--faint); margin: 0 7px; }
+
+/* Readable line length in the homepage bio: about 72 characters per line */
+.bio { max-width: 620px; }
+#writing .more-link { margin: 14px 0 0; font-size: 15px; }
