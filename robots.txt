@@ -8,7 +8,9 @@ Allow: /
 
 # AI training and scraping crawlers: please don't use the blog.
 # (The homepage stays open so research profiles and recruiters' tools can find me.)
-{% assign ai_bots = "GPTBot,ChatGPT-User,OAI-SearchBot,ClaudeBot,Claude-Web,anthropic-ai,Google-Extended,CCBot,PerplexityBot,Perplexity-User,Bytespider,Applebot-Extended,Meta-ExternalAgent,Meta-ExternalFetcher,FacebookBot,Amazonbot,cohere-ai,cohere-training-data-crawler,Diffbot,Omgilibot,ImagesiftBot,Timpibot,YouBot,DuckAssistBot,AI2Bot,PanguBot,Kangaroo Bot" | split: "," %}
+# AI search assistants (OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User,
+# DuckAssistBot) are not listed, so the blog can be found and cited in AI search answers.
+{% assign ai_bots = "GPTBot,ClaudeBot,Claude-Web,anthropic-ai,Google-Extended,CCBot,Bytespider,Applebot-Extended,Meta-ExternalAgent,Meta-ExternalFetcher,FacebookBot,Amazonbot,cohere-ai,cohere-training-data-crawler,Diffbot,Omgilibot,ImagesiftBot,Timpibot,YouBot,AI2Bot,PanguBot,Kangaroo Bot" | split: "," %}
 {% for bot in ai_bots %}User-agent: {{ bot }}
 {% endfor %}Disallow: /blog/
 
