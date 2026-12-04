@@ -633,3 +633,7 @@ section.first { margin-top: 0; }
 /* Temporary: the current photo is pre-cropped to a circle. Remove "round" from the <img> when a rectangular photo is added. */
 .portrait.round { height: 210px; border-radius: 50%; }
 @media (max-width: 640px) { .portrait.round { width: 120px; height: 120px; } }
+
+/* Named projects under each research direction */
+.interests .projects { display: block; margin-top: .15em; }
+.interests .projects .sep { color: var(--faint); margin: 0 7px; }
