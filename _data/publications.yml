@@ -22,7 +22,7 @@
       url           = {https://arxiv.org/abs/2609.40108}
     }
 
-- title: "MUSES: A Benchmark for Prospective Intellectual-Roots Retrieval"
+- title: "MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper"
   url: https://arxiv.org/abs/2609.00313
   authors: "<me>Rohan Pandey</me>, Sunjae Kwon, Hong Yu"
   venue: arXiv preprint
@@ -31,9 +31,10 @@
   links:
     - { label: arXiv, url: "https://arxiv.org/abs/2609.00313" }
     - { label: PDF, url: "https://arxiv.org/pdf/2609.00313" }
+    - { label: Project page, url: "/muses/" }
   bibtex: |
     @misc{pandey2026muses,
-      title         = {MUSES: A Benchmark for Prospective Intellectual-Roots Retrieval},
+      title         = {{MUSES}: Retrieving the Literature That Shapes a Researcher's Next Paper},
       author        = {Pandey, Rohan and Kwon, Sunjae and Yu, Hong},
       year          = {2026},
       eprint        = {2609.00313},
