@@ -31,7 +31,6 @@
   links:
     - { label: arXiv, url: "https://arxiv.org/abs/2609.00313" }
     - { label: PDF, url: "https://arxiv.org/pdf/2609.00313" }
-    - { label: Project page, url: "/muses/" }
   bibtex: |
     @misc{pandey2026muses,
       title         = {{MUSES}: Retrieving the Literature That Shapes a Researcher's Next Paper},
