@@ -1,5 +1,4 @@
 ---
-featured: true
 layout: post
 title: "Beginner Friendly Guide to Getting Started in Research (CS): Part 2"
 date: 2024-08-09

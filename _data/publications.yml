@@ -3,6 +3,8 @@
 # badge (optional): small pill like "Under review" or "Oral".
 
 - title: "OverdoseMoE: A Multi-Expert Framework for Opioid Overdose Risk Prediction"
+  thumb: /images/pubs/overdosemoe.png
+  thumb_alt: "Schematic: a year of diagnosis codes feeds language-model experts of different sizes, whose weighted mix gives 180-day overdose risk."
   url: https://arxiv.org/abs/2609.40108
   authors: "Mingchen Li, <me>Rohan Pandey</me>, Junhui Qian, Feiyun Ouyang, Sunjae Kwon, Hong Yu"
   venue: arXiv preprint
@@ -23,6 +25,8 @@
     }
 
 - title: "MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper"
+  thumb: /images/pubs/muses.png
+  thumb_alt: "From Figure 1 of the paper: a ranking built before the cutoff is compared with the next paper's references."
   url: https://arxiv.org/abs/2609.00313
   authors: "<me>Rohan Pandey</me>, Sunjae Kwon, Hong Yu"
   venue: arXiv preprint
@@ -43,6 +47,8 @@
     }
 
 - title: "Predicting first-episode homelessness among US Veterans using longitudinal EHR data: time-varying models and social risk factors"
+  thumb: /images/pubs/homelessness.png
+  thumb_alt: "From Figure 1 of the paper: machine learning, masked language and large language models predict first-episode homelessness."
   url: https://arxiv.org/abs/2602.02731
   authors: "<me>Rohan Pandey*</me>, Haijuan Yan, Hong Yu, Jack Tsai"
   venue: arXiv preprint

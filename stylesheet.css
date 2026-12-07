@@ -641,3 +641,15 @@ section.first { margin-top: 0; }
 /* Readable line length in the homepage bio: about 75 characters per line */
 .bio { max-width: 680px; }
 #writing .more-link { margin: 14px 0 0; font-size: 15px; }
+
+/* Publication thumbnails: a picture column beside papers that have one */
+.pub { display: grid; grid-template-columns: 176px minmax(0, 1fr); column-gap: 24px; }
+.pub-body { grid-column: 2; min-width: 0; }
+.pub-thumb { grid-column: 1; align-self: start; display: block; margin-top: 3px; }
+.pub-thumb img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 6px; background: #fff; }
+.pub-thumb:hover img { border-color: var(--accent); }
+@media (max-width: 640px) {
+  .pub { grid-template-columns: minmax(0, 1fr); }
+  .pub-body { grid-column: 1; }
+  .pub-thumb { max-width: 260px; margin: 0 0 10px; }
+}

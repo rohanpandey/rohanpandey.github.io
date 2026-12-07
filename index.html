@@ -50,7 +50,11 @@ image: /images/rohan.jpg
   <h2 class="section-title">Publications</h2>
   <ol class="pubs">
     {% for p in site.data.publications %}
-    <li class="pub">
+    <li class="pub{% if p.thumb %} has-thumb{% endif %}">
+      {%- if p.thumb %}
+      <a class="pub-thumb" href="{{ p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ p.thumb | relative_url }}" alt="{{ p.thumb_alt }}" width="800" height="500" loading="lazy"></a>
+      {%- endif %}
+      <div class="pub-body">
       <span class="pub-title"><a href="{{ p.url }}">{{ p.title }}</a></span>
       <p class="authors">
         {{ p.authors | replace: "<me>", '<span class="me">' | replace: "</me>", "</span>" }}
@@ -71,6 +75,7 @@ image: /images/rohan.jpg
         <pre><code>{{ p.bibtex | strip | xml_escape }}</code></pre>
       </div>
       {% endif %}
+      </div>
     </li>
     {% endfor %}
   </ol>
