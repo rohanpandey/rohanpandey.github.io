@@ -27,12 +27,13 @@
 - title: "MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper"
   thumb: /images/pubs/muses.png
   thumb_alt: "From Figure 1 of the paper: a ranking built before the cutoff is compared with the next paper's references."
-  url: https://arxiv.org/abs/2609.00313
+  url: https://rohanpandey.github.io/muses/
   authors: "<me>Rohan Pandey</me>, Sunjae Kwon, Hong Yu"
   venue: arXiv preprint
   year: 2026
   badge: Under review
   links:
+    - { label: Project page, url: "https://rohanpandey.github.io/muses/" }
     - { label: arXiv, url: "https://arxiv.org/abs/2609.00313" }
     - { label: PDF, url: "https://arxiv.org/pdf/2609.00313" }
   bibtex: |

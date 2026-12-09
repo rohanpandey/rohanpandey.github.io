@@ -1,0 +1,1470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MUSES: Retrieving the Literature That Shapes a Researcher’s Next Paper</title>
+<meta name="description" content="Search engines only help once you know what to ask. MUSES benchmarks query-free scientific literature discovery from past publications alone—across 1.04M cases and 1,633 author-surveyed papers.">
+
+<link rel="canonical" href="https://rohanpandey.github.io/muses/">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="LLM-friendly summary of MUSES">
+<meta property="og:url" content="https://rohanpandey.github.io/muses/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MUSES">
+<meta property="og:title" content="MUSES: Retrieving the Literature That Shapes a Researcher’s Next Paper">
+<meta property="og:description" content="Search engines only help once you know what to ask. MUSES benchmarks how well systems surface the papers that shape a researcher’s next study—from past publications alone.">
+<meta property="og:image" content="https://rohanpandey.github.io/muses/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MUSES: a ranked list built from past publications before a project begins, scored later against the next paper’s references and author-named inspirations.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MUSES: Retrieving the Literature That Shapes a Researcher’s Next Paper">
+<meta name="twitter:description" content="Search engines only help once you know what to ask. MUSES benchmarks query-free scientific literature discovery across 1.04M cases and 1,633 author-surveyed papers.">
+<meta name="twitter:image" content="https://rohanpandey.github.io/muses/assets/social-card.png">
+<meta name="twitter:image:alt" content="MUSES benchmark diagram showing a ranked list built from past publications before a project begins.">
+
+<!-- Scholarly metadata (Highwire Press tags for Google Scholar, Zotero, Semantic Scholar) -->
+<meta name="citation_title" content="MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper">
+<meta name="citation_author" content="Pandey, Rohan">
+<meta name="citation_author_institution" content="University of Massachusetts Amherst">
+<meta name="citation_author_institution" content="VA Bedford Health Care">
+<meta name="citation_author" content="Kwon, Sunjae">
+<meta name="citation_author_institution" content="University of Massachusetts Amherst">
+<meta name="citation_author_institution" content="VA Bedford Health Care">
+<meta name="citation_author" content="Yu, Hong">
+<meta name="citation_author_institution" content="University of Massachusetts Amherst">
+<meta name="citation_author_institution" content="VA Bedford Health Care">
+<meta name="citation_author_institution" content="University of Massachusetts Lowell">
+<meta name="citation_publication_date" content="2026/09/02">
+<meta name="citation_online_date" content="2026/11/24">
+<meta name="citation_arxiv_id" content="2609.00313">
+<meta name="citation_technical_report_institution" content="arXiv">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2609.00313">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2609.00313">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="scientific literature retrieval; prospective literature retrieval; scientific forecasting; prior work selection; query-free paper recommendation; profile-based citation recommendation; personalized scholarly search; scientific knowledge discovery; knowledge discovery for science; AI for science; AI4Science; literature discovery; research ideation; scientific discovery benchmark; researcher publication history; citation context; author survey">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315161B'/%3E%3Crect x='7' y='7.5' width='18' height='2.8' rx='1.4' fill='%23FAF8F4'/%3E%3Crect x='7' y='13.2' width='18' height='2.8' rx='1.4' fill='%23F5C842'/%3E%3Crect x='7' y='18.9' width='18' height='2.8' rx='1.4' fill='%23FAF8F4'/%3E%3Crect x='7' y='24.4' width='11' height='2.6' rx='1.3' fill='%23FAF8F4' opacity='.55'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://rohanpandey.github.io/muses/#webpage",
+      "url": "https://rohanpandey.github.io/muses/",
+      "name": "MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper",
+      "description": "Search engines only help once you know what to ask. MUSES benchmarks query-free scientific literature discovery from past publications alone—across 1.04M cases and 1,633 author-surveyed papers.",
+      "inLanguage": "en",
+      "primaryImageOfPage": "https://rohanpandey.github.io/muses/assets/social-card.png",
+      "mainEntity": {"@id": "https://arxiv.org/abs/2609.00313"}
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://arxiv.org/abs/2609.00313",
+      "headline": "MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper",
+      "name": "MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper",
+      "alternateName": ["MUSES", "MUSES: A Benchmark for Prospective Intellectual-Roots Retrieval"],
+      "description": "A benchmark of 1.04 million cases and 1,633 author-surveyed papers measuring query-free, profile-based scientific literature discovery from a researcher's past publications alone.",
+      "image": "https://rohanpandey.github.io/muses/assets/social-card.png",
+      "url": "https://arxiv.org/abs/2609.00313",
+      "sameAs": ["https://arxiv.org/abs/2609.00313", "https://arxiv.org/pdf/2609.00313"],
+      "identifier": {"@type": "PropertyValue", "propertyID": "arXiv", "value": "2609.00313"},
+      "datePublished": "2026-09-02",
+      "dateModified": "2026-11-24",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "publisher": {"@type": "Organization", "name": "arXiv"},
+      "author": [
+        {"@type": "Person", "name": "Rohan Pandey", "url": "https://rohanpandey.github.io/", "affiliation": [{"@type": "Organization", "name": "University of Massachusetts Amherst"}, {"@type": "Organization", "name": "VA Bedford Health Care"}]},
+        {"@type": "Person", "name": "Sunjae Kwon", "affiliation": [{"@type": "Organization", "name": "University of Massachusetts Amherst"}, {"@type": "Organization", "name": "VA Bedford Health Care"}]},
+        {"@type": "Person", "name": "Hong Yu", "affiliation": [{"@type": "Organization", "name": "University of Massachusetts Amherst"}, {"@type": "Organization", "name": "VA Bedford Health Care"}, {"@type": "Organization", "name": "University of Massachusetts Lowell"}]}
+      ],
+      "about": [
+        "AI for science",
+        "Knowledge discovery for science",
+        "Scientific knowledge discovery",
+        "Scientific literature discovery",
+        "Prospective literature retrieval",
+        "Research ideation and inspiration retrieval",
+        "Query-free paper recommendation",
+        "Profile-based citation recommendation",
+        "Personalized scholarly search",
+        "Scientific discovery benchmarks"
+      ],
+      "keywords": "MUSES benchmark, AI for science, AI4Science, knowledge discovery for science, scientific knowledge discovery, scientific literature discovery, scientific forecasting, prior work selection, literature discovery benchmark, prospective literature retrieval, research ideation, hypothesis inspiration, query-free paper recommendation, profile-based citation recommendation, personalized scholarly search, researcher publication history, citation context, author survey, S2ORC",
+      "mainEntityOfPage": {"@id": "https://rohanpandey.github.io/muses/#webpage"},
+      "abstract": "Some of the work that shapes a researcher's next paper is not something they went looking for: it may arrive before the project has a question anyone could search for. How much of it can be anticipated from a researcher's past publications alone? We introduce MUSES, a benchmark of 1.04 million cases built from the Semantic Scholar Open Research Corpus (S2ORC), of which 140,278 form the held-out test split. Given a researcher's papers before a cutoff, a system ranks 2.33 million earlier candidates for their next paper and is scored primarily on works the researcher had not cited before. Because citations alone do not show what shaped a paper, we also asked authors directly which works shaped or inspired their papers, yielding 1,633 author-collected evaluable cases, a distinct construct from the citation-based targets. A classifier grounded in human coding adds citation contexts where the next paper describes building on a work. Across lexical, dense and citation-graph retrievers and supervised models, we find that a researcher's past provides a useful guide to their next paper's literature, but retrieval becomes harder for works they had not previously cited. In the main comparison, history-based retrievers place a newly cited work in their top 100 for 30-37% of cases, against 5% for popularity. Among author-collected cases, one retriever finds a work the authors themselves named in 52% of cases (30% when targets exclude works the researcher previously cited). The researcher's own history also outperforms histories from topically similar researchers. For works the researcher had not previously cited, even pooling the evaluated rankings leaves 36-58% of cases without a target in any top-100 list, across citation-based and author-reported targets. Information about the project helps narrow this gap: in hindsight, adding the next paper's title improves retrieval, and adding its abstract improves it further. MUSES provides a benchmark for developing systems that help researchers discover literature relevant to their next project."
+    }
+  ]
+}
+</script>
+
+<style>
+@font-face{font-family:"Newsreader";src:url("assets/newsreader.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("assets/inter.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+/* ---- Semantic Design Tokens (Archival Editorial System · OKLCH) ---- */
+:root{
+  --bg:oklch(0.982 0.006 82);           /* archival warm paper #FAF8F4 */
+  --surface:oklch(0.954 0.008 80);      /* stepped warm stone #F1EEE8 */
+  --surface-raised:oklch(0.996 0.002 82);
+  --ink:oklch(0.19 0.012 260);          /* primary charcoal ink #15161B */
+  --ink-2:oklch(0.43 0.012 260);        /* secondary ink (>= 6.5:1) */
+  --ink-3:oklch(0.51 0.010 260);        /* tertiary metadata (>= 4.8:1) */
+  --rule:oklch(0.86 0.010 80);          /* structural hairline */
+  --rule-strong:oklch(0.24 0.012 260);  /* masthead & sidenote rule */
+
+  /* Semantic Figure-1 Evidence Lenses */
+  --bib:oklch(0.44 0.095 238);          /* steel blue · Bibliography */
+  --bib-soft:oklch(0.94 0.025 238);
+  --ctx:oklch(0.49 0.106 62);           /* warm ochre · Citation context */
+  --aut:oklch(0.44 0.135 352);          /* muted plum · Author reports */
+  --found:oklch(0.84 0.155 88);         /* highlighter gold · within reading depth */
+  --found-soft:oklch(0.96 0.055 92);
+  --base:oklch(0.68 0.012 260);         /* neutral comparison baseline */
+
+  /* Retriever family encodings for 24-model explorer */
+  --fam-dense:oklch(0.44 0.095 238);
+  --fam-graph:oklch(0.46 0.105 178);
+  --fam-sup:oklch(0.46 0.135 352);
+  --fam-lex:oklch(0.49 0.106 62);
+  --fam-pop:oklch(0.64 0.012 260);
+
+  --shadow-card:
+    0 0 0 1px oklch(0 0 0 / 0.07),
+    0 1px 2px -1px oklch(0 0 0 / 0.06),
+    0 6px 16px -6px oklch(0 0 0 / 0.05);
+  --shadow-sm:
+    0 0 0 1px oklch(0 0 0 / 0.06),
+    0 1px 2px oklch(0 0 0 / 0.07);
+  --image-outline:oklch(0 0 0 / 0.1);
+
+  --serif:"Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --wrap:70rem;
+  --gut:clamp(1.25rem,4vw,2.5rem);
+  --header-h:3.35rem;
+}
+
+/* ---- Reset & Typographic Craft ---- */
+*,*::before,*::after{box-sizing:border-box}
+html{
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  -webkit-text-size-adjust:100%;
+  scroll-behavior:smooth;
+  scroll-padding-block-start:calc(var(--header-h) + 1.25rem);
+}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:1rem;line-height:1.62;
+  font-feature-settings:"ss01","cv11";
+}
+h1,h2,h3,p,ol,ul,figure,table,pre{margin:0;padding:0}
+ol,ul{list-style:none}
+a{color:var(--bib);text-underline-position:from-font;text-decoration-thickness:from-font}
+button{
+  font:inherit;color:inherit;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition-property:transform,background-color,color,border-color,box-shadow;
+  transition-duration:150ms;transition-timing-function:ease-out;
+}
+button:not(:disabled):active{transform:scale(0.96)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
+[hidden]{display:none!important}
+.num{font-variant-numeric:tabular-nums}
+.mono{font-family:var(--mono)}
+.nw{white-space:nowrap}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gut)}
+.dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;display:inline-block}
+.skip{position:absolute;inset-inline-start:-999px;top:0}
+.skip:focus{
+  inset-inline-start:1rem;top:0.75rem;z-index:100;
+  background:var(--ink);color:var(--bg);padding:0.5rem 0.9rem;border-radius:5px;text-decoration:none;font-size:0.875rem;font-weight:600;
+}
+::selection{background:var(--found-soft);color:var(--ink)}
+
+/* ---- Sticky Editorial Masthead ---- */
+.mast{
+  position:sticky;top:0;z-index:40;
+  background:oklch(0.982 0.006 82 / 0.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--rule-strong);
+}
+.mast-inner{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;min-height:var(--header-h)}
+.brand{
+  display:inline-flex;align-items:center;gap:0.52rem;text-decoration:none;color:var(--ink);
+  font-family:var(--serif);font-weight:600;font-size:1.28rem;letter-spacing:-0.015em;flex-shrink:0;
+}
+.brand svg{width:1.25rem;height:1.25rem;flex-shrink:0}
+.mast-nav{display:flex;align-items:center;gap:1.3rem;font-size:0.84rem}
+.mast-nav a{color:var(--ink-2);text-decoration:none;font-weight:500;white-space:nowrap}
+.mast-nav a.nav-cta{background:var(--ink);color:var(--bg);padding:0.38rem 0.82rem;border-radius:5px;font-weight:600}
+@media (hover:hover){
+  .mast-nav a:hover{color:var(--ink);text-decoration:underline}
+  .mast-nav a.nav-cta:hover{background:oklch(0.29 0.012 260);color:var(--bg);text-decoration:none}
+}
+@media (max-width:860px){.mast-nav a.hide-md{display:none}}
+@media (max-width:620px){.mast-nav a:not(.nav-cta){display:none}}
+
+/* ---- Hero & Breakout 2-Lever Task Stage ---- */
+.hero{padding-block:clamp(1.35rem,2.8vw,2.1rem) clamp(2rem,4vw,3rem)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,21.5rem);gap:clamp(1.5rem,4vw,3.5rem);align-items:end}
+@media (max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
+.hero h1{
+  font-family:var(--serif);font-weight:500;
+  font-size:clamp(2.2rem,4.4vw,3.5rem);line-height:1.06;letter-spacing:-0.022em;
+  text-wrap:balance;max-width:20ch;
+}
+.hero-lede{margin-top:1.05rem;font-size:1.04rem;line-height:1.62;color:var(--ink-2);max-width:56ch;text-wrap:pretty}
+.hero-lede strong{color:var(--ink);font-weight:600}
+.hero-meta{border-inline-start:1px solid var(--rule);padding-inline-start:1.45rem;font-size:0.9rem;min-width:0}
+@media (max-width:900px){.hero-meta{border-inline-start:0;border-top:1px solid var(--rule);padding-inline-start:0;padding-top:1.15rem}}
+.authors{font-weight:550;color:var(--ink);line-height:1.45}
+.authors a{color:inherit;text-decoration-color:var(--rule)}
+.authors sup,.affil sup{font-size:0.68em;color:var(--ink-2);margin-inline-start:0.08em}
+.affil{margin-top:0.28rem;font-size:0.81rem;color:var(--ink-2);line-height:1.5}
+.affil span{display:inline-block;margin-inline-end:0.7rem}
+.actions{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1.1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:0.45rem;padding:0.5rem 0.92rem;border-radius:6px;
+  font-size:0.875rem;font-weight:600;text-decoration:none;border:1px solid var(--rule-strong);
+  color:var(--ink);background:transparent;line-height:1.25;
+}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media (hover:hover){
+  .btn:hover{background:var(--surface)}
+  .btn.primary:hover{background:oklch(0.29 0.012 260);border-color:oklch(0.29 0.012 260)}
+}
+
+/* Concentric Cutoff Stage: outer 14px, padding 10px -> inner 6px */
+.stage{
+  margin-top:clamp(1.2rem,2.1vw,1.7rem);
+  background:var(--surface-raised);border:1px solid transparent;box-shadow:var(--shadow-card);
+  border-radius:14px;padding:10px;
+}
+.stage-top{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:0.55rem 1.25rem;padding:0.42rem 0.7rem 0.68rem;border-bottom:1px solid var(--rule);
+}
+.stage-title{font-size:0.84rem;color:var(--ink-2)}
+.stage-title strong{color:var(--ink);font-weight:650;margin-inline-end:0.45rem}
+.stage-ctls{display:flex;flex-wrap:wrap;gap:0.45rem}
+.lever{
+  display:inline-flex;align-items:center;gap:0.4rem;padding:0.42rem 0.8rem;border-radius:6px;
+  font-size:0.81rem;font-weight:600;border:1px solid var(--rule);background:var(--bg);color:var(--ink);
+}
+.lever[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lever.tier-lever[aria-pressed="true"]{background:var(--bib);color:#fff;border-color:var(--bib)}
+.lever:disabled{opacity:0.45;cursor:not-allowed}
+@media (hover:hover){.lever:not(:disabled):not([aria-pressed="true"]):hover{border-color:var(--ink-2);background:var(--surface)}}
+
+.stage-body{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.15fr) 1px minmax(0,1.15fr);padding-block:0.62rem 0.28rem}
+.pane{padding:0.32rem 0.9rem;min-width:0}
+.pane-kicker{font-size:0.71rem;letter-spacing:0.055em;text-transform:uppercase;color:var(--ink-2);margin-bottom:0.12rem}
+.pane-head{font-size:0.89rem;font-weight:650;color:var(--ink);margin-bottom:0.58rem}
+.doc-row{display:flex;gap:0.35rem;margin-bottom:0.75rem}
+.doc-ico{width:1.95rem;height:2.55rem;border-radius:4px;background:var(--surface);border:1px solid var(--rule);position:relative;flex-shrink:0}
+.doc-ico::before,.doc-ico::after{content:"";position:absolute;inset-inline:5px;height:2px;background:var(--ink-3);opacity:0.45}
+.doc-ico::before{top:7px}.doc-ico::after{top:13px;inset-inline-end:8px}
+.doc-ico.prior-src{border-color:var(--bib);background:var(--bib-soft)}
+.pane-copy{font-size:0.83rem;line-height:1.5;color:var(--ink-2);text-wrap:pretty}
+.pane-copy + .pane-copy{margin-top:0.45rem}
+.pane-copy strong{color:var(--ink);font-weight:600}
+
+.cut-rule{position:relative;border-inline-start:2px dashed var(--rule-strong)}
+.cut-pill{
+  position:absolute;top:50%;inset-inline-start:-1px;transform:translate(-50%,-50%) rotate(-90deg);
+  background:var(--surface-raised);padding:0.12rem 0.58rem;
+  font-size:0.7rem;font-weight:650;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink);white-space:nowrap;
+}
+.plist{display:grid;gap:0.3rem}
+.pitem{
+  display:flex;align-items:center;gap:0.6rem;padding:0.38rem 0.68rem;border-radius:6px;
+  border:1px solid var(--rule);background:var(--bg);font-size:0.84rem;font-weight:500;
+  transition-property:background-color,border-color,opacity;transition-duration:200ms;transition-timing-function:cubic-bezier(0.2,0,0,1);
+}
+.prank{font-size:0.75rem;color:var(--ink-2);width:1.1rem;text-align:end;flex-shrink:0}
+.pbadge{
+  margin-inline-start:auto;font-size:0.71rem;font-weight:600;padding:0.1rem 0.42rem;
+  border-radius:4px;opacity:0;white-space:nowrap;transition:opacity 180ms ease-out;
+}
+.future-box{position:relative}
+.stage .future-list .pitem{background:var(--surface);border-color:transparent;color:transparent;user-select:none}
+.stage .future-list .pitem .prank{color:transparent}
+.veil{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;transition:opacity 180ms ease-out}
+.veil span{
+  background:var(--surface-raised);border:1px solid var(--rule);border-radius:99px;
+  padding:0.28rem 0.74rem;font-size:0.77rem;font-weight:600;color:var(--ink-2);box-shadow:0 2px 8px oklch(0 0 0 / 0.06);
+}
+.stage.revealed .veil{opacity:0}
+.stage.revealed .future-list .pitem{background:var(--bg);border-color:var(--rule);color:var(--ink);user-select:auto}
+.stage.revealed .pitem.hit{background:var(--found-soft);border-color:var(--found)}
+.stage.revealed .pitem.hit .pbadge{opacity:1;background:var(--found);color:var(--ink)}
+.stage.revealed .pitem.miss{border-style:dashed}
+.stage.revealed .pitem.miss .pbadge{opacity:1;background:var(--surface);color:var(--ink-2)}
+.stage.revealed.only-new .pitem.prior{background:var(--surface);border-color:var(--rule);opacity:0.46}
+.stage.revealed.only-new .pitem.prior .pbadge{background:var(--rule);color:var(--ink-2);text-decoration:line-through}
+
+.stage-foot{
+  margin-top:0.35rem;padding:0.54rem 0.8rem;border-radius:6px;background:var(--surface);
+  font-size:0.83rem;color:var(--ink-2);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0.35rem 1.2rem;
+}
+.stage-foot strong{color:var(--ink);font-weight:600}
+@media (max-width:860px){
+  .stage-body{grid-template-columns:minmax(0,1fr);gap:0.85rem}
+  .cut-rule{border-inline-start:0;border-top:2px dashed var(--rule-strong);height:0;margin:0.45rem 0.9rem}
+  .cut-pill{top:0;inset-inline-start:50%;transform:translate(-50%,-50%)}
+}
+
+/* Disclosures */
+details.fold{margin-top:1.1rem}
+details.fold > summary{
+  display:inline-flex;align-items:center;gap:0.5rem;padding:0.44rem 0.82rem;border:1px solid var(--rule);
+  border-radius:6px;background:var(--surface-raised);font-size:0.83rem;font-weight:600;color:var(--ink);
+  cursor:pointer;list-style:none;
+}
+details.fold > summary::-webkit-details-marker{display:none}
+details.fold > summary::before{content:"+";font-size:1.05rem;line-height:0.8;color:var(--ink-2)}
+details.fold[open] > summary::before{content:"\2212"}
+details.fold > summary .lbl-open,details.fold[open] > summary .lbl-shut{display:none}
+details.fold[open] > summary .lbl-open{display:inline}
+@media (hover:hover){details.fold > summary:hover{border-color:var(--ink-2);background:var(--surface)}}
+.paperfig figure{margin-top:0.95rem;max-width:46rem}
+.paperfig img{display:block;width:100%;height:auto;border-radius:10px;background:#fff;outline:1px solid var(--image-outline);outline-offset:-1px}
+.paperfig figcaption{margin-top:0.6rem;font-size:0.83rem;line-height:1.5;color:var(--ink-2);max-width:64ch}
+
+/* ---- Sections, Extending-Rule Kickers & Ultra-Short Sidenotes ---- */
+section.band{padding-block:clamp(2.5rem,5.2vw,4rem)}
+section.band + section.band{border-top:1px solid var(--rule)}
+.rule-kicker{display:flex;align-items:center;gap:0.85rem;margin-bottom:0.8rem}
+.rule-kicker span{font-size:0.73rem;font-weight:650;letter-spacing:0.065em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.rule-kicker::after{content:"";height:1px;flex:1;background:var(--rule)}
+@media (max-width:540px){.rule-kicker span{white-space:normal}.rule-kicker::after{display:none}}
+.band h2{
+  font-family:var(--serif);font-weight:500;
+  font-size:clamp(1.7rem,3.2vw,2.35rem);line-height:1.12;letter-spacing:-0.018em;
+  max-width:28ch;text-wrap:balance;
+}
+.prose{margin-top:0.9rem;max-width:62ch;color:var(--ink-2);text-wrap:pretty}
+.prose strong{color:var(--ink);font-weight:600}
+.note-line{margin-top:1.15rem;font-size:0.84rem;line-height:1.55;color:var(--ink-2);max-width:64ch}
+
+/* ---- Exact Coordinate Axis Baseline (Grammar B Shared Foundation) ---- */
+.ax-axis{
+  position:relative;height:1.45rem;margin-top:0.42rem;border-top:1px solid var(--rule);
+  font-size:0.71rem;color:var(--ink-3);
+}
+.ax-axis span{position:absolute;top:0.28rem;inset-inline-start:var(--p);transform:translateX(-50%);white-space:nowrap}
+.ax-axis span::before{content:"";position:absolute;top:-0.3rem;left:50%;width:1px;height:4px;background:var(--rule-strong);opacity:0.45}
+.ax-axis span:first-child{transform:none}
+.ax-axis span:first-child::before{left:0}
+.ax-axis span:last-child{transform:translateX(-100%)}
+.ax-axis span:last-child::before{left:auto;right:0}
+
+/* ---- Section 1: Three Evidence Lenses + Compact Blind-Spot Strip ---- */
+.lenses{margin-top:1.6rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0.95rem}
+@media (max-width:820px){.lenses{grid-template-columns:minmax(0,1fr)}}
+.lens{
+  background:var(--surface-raised);border:1px solid transparent;box-shadow:var(--shadow-card);
+  border-radius:12px;padding:1.15rem 1.2rem;display:flex;flex-direction:column;gap:0.4rem;
+  border-top:3px solid var(--lens-c);
+}
+.lens-head{display:flex;align-items:center;justify-content:space-between;font-size:0.72rem;font-weight:650;letter-spacing:0.04em;text-transform:uppercase;color:var(--lens-c)}
+.lens h3{font-family:var(--serif);font-size:1.22rem;font-weight:500;line-height:1.22;color:var(--ink)}
+.lens p{font-size:0.86rem;line-height:1.5;color:var(--ink-2);text-wrap:pretty}
+.lens .lens-n{margin-top:auto;padding-top:0.55rem;font-size:0.79rem;font-weight:650;color:var(--ink)}
+
+.blindspot{
+  margin-top:1.35rem;padding:1.05rem 1.2rem;border-radius:10px;
+  background:var(--surface);border:1px solid var(--rule);
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 2.25rem;
+}
+@media (max-width:740px){.blindspot{grid-template-columns:minmax(0,1fr)}}
+.bs-head{display:flex;align-items:baseline;justify-content:space-between;gap:0.75rem}
+.bs-val{font-family:var(--serif);font-size:1.75rem;font-weight:500;line-height:1;color:var(--aut)}
+.bs-lbl{font-size:0.86rem;font-weight:650;color:var(--ink)}
+.bs-bar{margin-top:0.5rem;height:9px;border-radius:3px;background:oklch(0 0 0 / 0.08);overflow:hidden}
+.bs-bar i{display:block;height:100%;background:var(--aut);border-radius:3px}
+.bs-desc{margin-top:0.45rem;font-size:0.82rem;line-height:1.48;color:var(--ink-2);text-wrap:pretty}
+
+/* ---- Section 2: Interactive 150-Square Reading-Depth Waffle (Grammar A) ---- */
+.waffle-card{
+  margin-top:1.6rem;background:var(--surface-raised);border:1px solid transparent;box-shadow:var(--shadow-card);
+  border-radius:14px;padding:1.25rem 1.35rem;
+}
+.wc-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem 2.5rem;align-items:start}
+@media (max-width:860px){.wc-layout{grid-template-columns:minmax(0,1fr)}}
+.wc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.3rem 0.75rem;padding-bottom:0.75rem;border-bottom:1px solid var(--rule);margin-bottom:1rem}
+.wc-head strong{font-size:0.9rem;font-weight:650}
+.wc-head span{font-size:0.75rem;color:var(--ink-2);white-space:nowrap}
+.k-seg{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:4px;border-radius:8px;background:var(--surface)}
+.k-seg button{border:0;background:transparent;padding:0.4rem 0.25rem;border-radius:5px;font-size:0.79rem;font-weight:600;color:var(--ink-2)}
+.k-seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);box-shadow:var(--shadow-sm)}
+.wc-stat{display:flex;align-items:baseline;gap:0.85rem;margin-top:0.95rem}
+.wc-big{font-family:var(--serif);font-size:2.45rem;font-weight:500;line-height:1;letter-spacing:-0.025em;color:var(--aut)}
+.wc-stat p{font-size:0.84rem;line-height:1.45;color:var(--ink-2);text-wrap:pretty}
+.wc-stat strong{color:var(--ink)}
+.waffle-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.25rem 0.75rem;font-size:0.73rem;color:var(--ink-2);margin-bottom:0.45rem}
+.waffle{display:grid;grid-template-columns:repeat(15,1fr);gap:4px}
+.wcell{aspect-ratio:1;border-radius:2px;background:oklch(0.88 0.008 80);transition-property:background-color,transform;transition-duration:180ms;transition-timing-function:ease-out}
+.wcell.in-k{background:var(--found)}
+.wcell.target{background:var(--ink);border-radius:50%;transform:scale(1.16);position:relative;z-index:2}
+.wcell.target.found{background:var(--aut);box-shadow:0 0 0 2px var(--surface-raised),0 0 0 3.5px var(--aut)}
+.case-list{margin-top:0.95rem;border-top:1px solid var(--rule);padding-top:0.75rem;display:grid;gap:0.55rem}
+.case-row{display:grid;grid-template-columns:3rem minmax(0,1fr) auto;gap:0.6rem;align-items:baseline;font-size:0.82rem;line-height:1.4}
+.rpill{font-size:0.73rem;font-weight:650;text-align:center;padding:0.1rem 0.32rem;border-radius:4px;background:var(--surface);color:var(--ink-2)}
+.case-row.hit .rpill{background:var(--aut);color:#fff}
+.case-row.miss{color:var(--ink-2)}
+.case-row b{color:var(--ink);font-weight:600}
+.case-row.miss b{color:var(--ink-2)}
+.cstate{font-size:0.73rem;font-weight:600;color:var(--ink-2);white-space:nowrap}
+.case-row.hit .cstate{color:var(--aut)}
+@media (max-width:520px){
+  .case-row{grid-template-columns:3rem minmax(0,1fr);gap:0.18rem 0.6rem}
+  .cstate{grid-column:2;justify-self:start}
+}
+
+/* Folded 5-Field Chart (Table 21) */
+.field-panel{margin-top:1rem;max-width:44rem;padding:1.1rem 1.2rem;border-radius:10px;background:var(--surface-raised);border:1px solid var(--rule)}
+.frows{display:grid;gap:0.7rem}
+.frow-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.2rem 0.6rem;font-size:0.81rem;margin-bottom:0.24rem}
+.frow-head strong{font-weight:600;color:var(--ink)}
+.frow-head span{font-size:0.74rem;color:var(--ink-2)}
+.ftrack{
+  position:relative;height:13px;border-radius:3px;
+  background-color:oklch(0 0 0 / 0.045);
+  background-image:repeating-linear-gradient(90deg,transparent 0 calc(100% / 7 - 1px),oklch(0 0 0 / 0.09) calc(100% / 7 - 1px) calc(100% / 7));
+}
+.fbar-all{position:absolute;top:2px;bottom:2px;inset-inline-start:0;border-radius:2px;background:color-mix(in oklab,var(--aut) 34%,var(--bg));width:calc(var(--all) / 70 * 100%)}
+.fbar-new{position:absolute;top:2px;bottom:2px;inset-inline-start:0;border-radius:2px;background:var(--aut);width:calc(var(--new) / 70 * 100%)}
+
+/* ---- Grammar B: Zero-Chrome Horizontal Bars & 2-Point Range ---- */
+.two-col{margin-top:1.75rem;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,0.85fr);gap:clamp(1.75rem,4vw,3.25rem);align-items:start}
+@media (max-width:880px){.two-col{grid-template-columns:minmax(0,1fr)}}
+.chart-title{font-size:0.93rem;font-weight:650;color:var(--ink)}
+.chart-sub{font-size:0.78rem;color:var(--ink-2);margin-top:0.15rem;margin-bottom:1.05rem}
+
+.zchart{position:relative}
+.zgrid{position:absolute;top:0;bottom:1.9rem;inset-inline-start:11.6rem;inset-inline-end:3.6rem;pointer-events:none}
+.zgrid i{position:absolute;top:0;bottom:0;inset-inline-start:var(--p);width:1px;background:var(--rule);opacity:0.7}
+.zrows{display:grid;gap:0.5rem;position:relative}
+.zrow{display:grid;grid-template-columns:11.6rem minmax(0,1fr);align-items:center}
+.zname{font-size:0.82rem;padding-inline-end:0.8rem;line-height:1.25;color:var(--ink)}
+.zname small{display:block;font-size:0.72rem;color:var(--ink-2)}
+.zbar-cell{display:flex;align-items:center;gap:0.5rem;min-width:0}
+.ztrack{flex:1;height:12px;display:flex;align-items:center}
+.zbar{height:12px;border-radius:2px;background:var(--bib);width:calc(var(--v) / var(--max) * 100%);min-width:2px}
+.zrow.pop .zbar{background:var(--base)}
+.zrow.ref .zname{font-weight:650}
+.zval{font-size:0.8rem;font-weight:650;width:3.1rem;text-align:end;flex-shrink:0}
+.zaxis-wrap{margin-inline-start:11.6rem;margin-inline-end:3.6rem}
+@media (max-width:560px){
+  .zrow{grid-template-columns:8.2rem minmax(0,1fr)}
+  .zgrid{inset-inline-start:8.2rem}
+  .zaxis-wrap{margin-inline-start:8.2rem}
+  .zaxis-wrap .ax-axis span:not(:first-child):not(:last-child){display:none}
+}
+
+.dumb-card{border-inline-start:1px solid var(--rule);padding-inline-start:clamp(1.5rem,3vw,2.5rem)}
+@media (max-width:880px){.dumb-card{border-inline-start:0;padding-inline-start:0;border-top:1px solid var(--rule);padding-top:1.5rem}}
+.dumb-plot{position:relative;margin-top:0.45rem}
+.dumb-grid{position:absolute;top:0;bottom:1.9rem;inset-inline-start:8rem;inset-inline-end:0.5rem;pointer-events:none}
+.dumb-grid i{position:absolute;top:0;bottom:0;inset-inline-start:var(--p);width:1px;background:var(--rule);opacity:0.7}
+.dumb-rows{display:grid;gap:1.1rem;position:relative}
+.dumb-row{display:grid;grid-template-columns:8rem minmax(0,1fr);align-items:center;padding-inline-end:0.5rem}
+.dumb-lbl{font-size:0.81rem;font-weight:600;padding-inline-end:0.7rem;line-height:1.25}
+.dumb-lbl small{display:block;font-weight:400;font-size:0.71rem;color:var(--ink-2)}
+.dumb-lane{position:relative;height:24px}
+.dumb-span{position:absolute;top:11px;height:2px;background:var(--bib);inset-inline-start:calc(var(--a) / 0.16 * 100%);width:calc((var(--b) - var(--a)) / 0.16 * 100%)}
+.dumb-pt{position:absolute;top:6px;width:12px;height:12px;border-radius:50%;transform:translateX(-50%)}
+.dumb-pt.matched{inset-inline-start:calc(var(--a) / 0.16 * 100%);background:var(--bg);border:2px solid var(--ink-2)}
+.dumb-pt.own{inset-inline-start:calc(var(--b) / 0.16 * 100%);background:var(--bib)}
+.dumb-ratio{position:absolute;top:-11px;inset-inline-start:calc((var(--a) + var(--b)) / 2 / 0.16 * 100%);transform:translateX(-50%);font-size:0.72rem;font-weight:650;color:var(--bib);white-space:nowrap}
+.dumb-axis-wrap{margin-inline-start:8rem;margin-inline-end:0.5rem}
+.leg-row{display:flex;flex-wrap:wrap;gap:0.35rem 1.05rem;font-size:0.75rem;color:var(--ink-2);margin-bottom:0.85rem}
+.leg-row span{display:inline-flex;align-items:center;gap:0.38rem}
+.leg-row i{width:9px;height:9px;border-radius:50%;display:inline-block}
+@media (max-width:480px){
+  .dumb-row{grid-template-columns:6.8rem minmax(0,1fr)}
+  .dumb-grid{inset-inline-start:6.8rem}
+  .dumb-axis-wrap{margin-inline-start:6.8rem}
+}
+
+/* ---- Section 4: Discovery Ceiling (Unified Horizontal Grammar B + Compact Table) ---- */
+.ceiling-grid{margin-top:1.75rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.75rem,4vw,3rem);align-items:start}
+@media (max-width:860px){.ceiling-grid{grid-template-columns:minmax(0,1fr)}}
+.pool-rows{display:grid;gap:1.05rem}
+.prow-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;font-size:0.83rem;margin-bottom:0.3rem;gap:0.2rem 0.6rem}
+.prow-top strong{font-weight:650;display:inline-flex;align-items:center;gap:0.4rem}
+.prow-top span{font-size:0.75rem;color:var(--ink-2)}
+.ptrack{
+  height:14px;border-radius:3px;background-color:oklch(0 0 0 / 0.045);
+  background-image:repeating-linear-gradient(90deg,transparent 0 calc(20% - 1px),oklch(0 0 0 / 0.09) calc(20% - 1px) 20%);
+  display:flex;overflow:hidden;
+}
+.pbest{height:100%;background:var(--c);width:calc(var(--best) * 1%)}
+.padd{height:100%;background:color-mix(in oklab,var(--c) 34%,var(--bg));width:calc(var(--add) * 1%)}
+
+/* Grammar C: Compact Data Tables */
+.plain{width:100%;border-collapse:collapse;font-size:0.86rem}
+.plain caption{text-align:start;font-weight:650;font-size:0.93rem;padding-bottom:0.5rem;color:var(--ink)}
+.plain caption span{display:block;font-weight:400;font-size:0.78rem;color:var(--ink-2);margin-top:0.12rem}
+.plain th,.plain td{text-align:start;padding:0.5rem 1.1rem 0.5rem 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.plain th:last-child,.plain td:last-child{padding-inline-end:0}
+.plain thead th{font-size:0.75rem;color:var(--ink-2);font-weight:650;border-bottom:1.5px solid var(--rule-strong)}
+.plain tbody th{font-weight:500;color:var(--ink)}
+.plain td.num,.plain th.num{text-align:end;white-space:nowrap}
+.plain td.num:not(:last-child),.plain th.num:not(:last-child){padding-inline-end:1.3rem}
+.plain tr.us th,.plain tr.us td{background:var(--surface);font-weight:650}
+.plain tr.us th{padding-inline-start:0.55rem}
+.scroll-x{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.scroll-x table.wide-table{min-width:46rem}
+@media (max-width:520px){
+  .plain{font-size:0.81rem}
+  .plain th,.plain td{padding:0.48rem 0.65rem 0.48rem 0}
+  .plain td.num:not(:last-child),.plain th.num:not(:last-child){padding-inline-end:0.75rem}
+}
+
+/* ---- Section 5: Hindsight Small Multiples + Open Question ---- */
+.seg-bar{margin-top:1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.7rem}
+.seg{display:inline-flex;flex-wrap:wrap;gap:3px;padding:3px;border-radius:8px;background:var(--surface);border:1px solid var(--rule)}
+.seg button{border:0;background:transparent;padding:0.36rem 0.74rem;border-radius:5px;font-size:0.81rem;font-weight:600;color:var(--ink-2);white-space:nowrap}
+.seg button[aria-pressed="true"]{background:var(--surface-raised);color:var(--ink);box-shadow:var(--shadow-sm)}
+.multiples{margin-top:1.25rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.75rem}
+@media (max-width:780px){.multiples{grid-template-columns:minmax(0,1fr);gap:1.4rem}}
+.mult-head{display:flex;align-items:baseline;justify-content:space-between;padding-bottom:0.45rem;border-bottom:1px solid var(--rule);margin-bottom:0.8rem}
+.mult-head h3{font-size:0.88rem;font-weight:650;display:flex;align-items:center;gap:0.42rem}
+.mult-head span{font-size:0.74rem;color:var(--ink-2)}
+.m-bars{display:grid;gap:0.6rem}
+.m-row{display:grid;gap:0.2rem}
+.m-lbl{display:flex;justify-content:space-between;font-size:0.78rem;color:var(--ink-2)}
+.m-lbl b{color:var(--ink);font-weight:650}
+.m-track{
+  height:11px;border-radius:2px;background-color:oklch(0 0 0 / 0.045);
+  background-image:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),oklch(0 0 0 / 0.09) calc(25% - 1px) 25%);
+  overflow:hidden;
+}
+.m-track.six{background-image:repeating-linear-gradient(90deg,transparent 0 calc(100% / 6 - 1px),oklch(0 0 0 / 0.09) calc(100% / 6 - 1px) calc(100% / 6))}
+.m-fill{height:100%;border-radius:2px;width:calc(var(--v) / 80 * 100%);transition:width 300ms cubic-bezier(0.2,0,0,1)}
+.m-fill.solid{background:var(--c)}
+.m-fill.hatch{background-image:repeating-linear-gradient(135deg,var(--c) 0 5px,color-mix(in oklab,var(--c) 42%,var(--bg)) 5px 9px)}
+
+.open-question{
+  margin-top:2.25rem;padding:clamp(1.35rem,3vw,1.95rem);border-radius:12px;
+  background:var(--surface);border-inline-start:3px solid var(--ink);
+}
+.open-question h3{font-family:var(--serif);font-size:clamp(1.38rem,2.4vw,1.75rem);font-weight:500;line-height:1.18;max-width:30ch;text-wrap:balance}
+.open-question p{margin-top:0.7rem;font-size:0.98rem;line-height:1.62;color:var(--ink-2);max-width:62ch;text-wrap:pretty}
+.open-question strong{color:var(--ink);font-weight:600}
+
+/* ---- Section 6: Compact-Default 24-Retriever Explorer ---- */
+.xp-card{margin-top:1.5rem;background:var(--surface-raised);border:1px solid transparent;box-shadow:var(--shadow-card);border-radius:14px;padding:1.25rem 1.35rem}
+.xp-ctl{display:flex;flex-wrap:wrap;gap:0.8rem 1.4rem;padding-bottom:1rem;border-bottom:1px solid var(--rule);margin-bottom:0.95rem}
+.ctl-grp{display:flex;flex-direction:column;gap:0.28rem}
+.ctl-lbl{font-size:0.71rem;font-weight:650;letter-spacing:0.05em;text-transform:uppercase;color:var(--ink-2)}
+.xp-head{padding-bottom:0.8rem;line-height:1.35}
+.xp-head b{display:block;font-size:0.92rem;font-weight:650;color:var(--ink)}
+.xp-head span{display:block;font-weight:400;font-size:0.78rem;color:var(--ink-2);margin-top:0.12rem}
+.xp-table-wrap{position:relative}
+.xp-grid{position:absolute;top:0;bottom:1.9rem;inset-inline-start:15.5rem;inset-inline-end:4.1rem;pointer-events:none}
+.xp-grid i{position:absolute;top:0;bottom:0;inset-inline-start:var(--p);width:1px;background:var(--rule);opacity:0.65}
+.xp-table{width:100%;border-collapse:collapse;position:relative}
+.xp-table tr.xp-grp th{padding:0.9rem 0 0.32rem;font-size:0.73rem;font-weight:650;letter-spacing:0.04em;text-transform:uppercase;color:var(--ink-2);text-align:start;background:var(--surface-raised);position:relative;z-index:2}
+.xp-table tr.xp-grp:first-child th{padding-top:0.2rem}
+.xp-row th{width:15.5rem;padding:0.26rem 0.8rem 0.26rem 0;text-align:start;font-weight:500;font-size:0.83rem;line-height:1.25;vertical-align:middle}
+.xp-row.is-ref th{font-weight:650}
+.xp-name{display:flex;align-items:center;gap:0.48rem}
+.fam-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;background:var(--fam-c)}
+.xp-row small{display:block;font-size:0.72rem;color:var(--ink-2);font-weight:400}
+.xp-row td{padding:0.26rem 0;vertical-align:middle}
+.xp-bar-cell{display:flex;align-items:center;gap:0.55rem}
+.xp-track{flex:1;height:11px;border-radius:2px;background:oklch(0 0 0 / 0.04);overflow:hidden}
+.xp-bar{display:block;height:100%;border-radius:2px;background:var(--fam-c);width:calc(var(--pct) * 1%);transition:width 260ms cubic-bezier(0.2,0,0,1)}
+.xp-bar-cell b{font-size:0.79rem;font-weight:650;width:3.55rem;text-align:end;flex-shrink:0}
+.xp-axis-wrap{margin-inline-start:15.5rem;margin-inline-end:4.1rem}
+.fam-dense{--fam-c:var(--fam-dense)}
+.fam-graph{--fam-c:var(--fam-graph)}
+.fam-sup{--fam-c:var(--fam-sup)}
+.fam-lex{--fam-c:var(--fam-lex)}
+.fam-pop{--fam-c:var(--fam-pop)}
+.xp-card.compact .xp-extra{display:none}
+.xp-foot{margin-top:0.85rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.65rem 1.25rem}
+.xp-readout{font-size:0.84rem;color:var(--ink-2)}
+.xp-readout strong{color:var(--ink)}
+@media (max-width:640px){
+  .xp-card{padding:1rem 0.95rem}
+  .xp-row th{width:9.5rem;font-size:0.79rem}
+  .xp-grid{inset-inline-start:9.5rem}
+  .xp-axis-wrap{margin-inline-start:9.5rem}
+  .xp-axis-wrap .ax-axis span:not(:first-child):not(:last-child){display:none}
+}
+
+/* ---- Section 7: Abstract & Citation ---- */
+.abstract-body{margin-top:1rem;max-width:68ch;font-size:0.99rem;line-height:1.7;color:var(--ink);text-wrap:pretty}
+.cite-block{margin-top:2.25rem;padding-top:2rem;border-top:1px solid var(--rule)}
+.cite-block h3{font-family:var(--serif);font-size:1.45rem;font-weight:500;margin-bottom:0.55rem}
+pre.bib{
+  margin-top:0.9rem;padding:1.05rem 1.15rem;border-radius:10px;
+  background:var(--ink);color:oklch(0.95 0.005 82);
+  font-family:var(--mono);font-size:0.82rem;line-height:1.58;white-space:pre-wrap;overflow-wrap:anywhere;
+}
+.copy-row{display:flex;align-items:center;gap:0.9rem;margin-top:0.8rem}
+.copy-msg{font-size:0.84rem;color:var(--ink-2)}
+
+footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2.5rem;font-size:0.84rem;color:var(--ink-2)}
+.foot-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.6rem 2rem}
+.foot-inner p{max-width:62ch}
+
+@media (max-width:760px){
+  .btn,.lever,.seg button,.k-seg button,.mast-nav a.nav-cta,details.fold > summary{min-height:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="#top" aria-label="MUSES, back to top">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="6" fill="currentColor"/>
+        <rect x="7" y="7.5" width="18" height="2.8" rx="1.4" fill="#FAF8F4"/>
+        <rect x="7" y="13.2" width="18" height="2.8" rx="1.4" fill="#F5C842"/>
+        <rect x="7" y="18.9" width="18" height="2.8" rx="1.4" fill="#FAF8F4"/>
+        <rect x="7" y="24.4" width="11" height="2.6" rx="1.3" fill="#FAF8F4" opacity="0.55"/>
+      </svg>
+      MUSES
+    </a>
+    <nav class="mast-nav" aria-label="Page sections">
+      <a class="hide-md" href="#evidence">Evidence</a>
+      <a class="hide-md" href="#survey">Survey</a>
+      <a href="#personal">Findings</a>
+      <a class="hide-md" href="#hindsight">Hindsight</a>
+      <a href="#explorer">24 systems</a>
+      <a href="#cite">Cite</a>
+      <a class="nav-cta" href="https://arxiv.org/abs/2609.00313">arXiv Paper</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- =========================================================================
+     0 · HERO & BREAKOUT 2-LEVER TASK STAGE
+     ========================================================================= -->
+<div class="hero wrap">
+  <div class="hero-grid">
+    <div>
+      <h1>Retrieving the Literature That Shapes a Researcher’s Next Paper</h1>
+      <p class="hero-lede">Search engines only help once you know what to ask. Before a new project even has a question, all a discovery tool has is a scientist’s past publications. <strong>MUSES benchmarks how well systems can surface the papers that will shape a researcher’s next study—before it begins.</strong></p>
+    </div>
+    <div class="hero-meta">
+      <p class="authors"><a href="https://rohanpandey.github.io/">Rohan Pandey</a><sup>1,2</sup>, Sunjae Kwon<sup>1,2</sup>, Hong Yu<sup>1,2,3</sup></p>
+      <p class="affil"><span><sup>1</sup> UMass Amherst</span><span><sup>2</sup> VA Bedford Health Care</span><span><sup>3</sup> UMass Lowell</span></p>
+      <div class="actions">
+        <a class="btn primary" href="https://arxiv.org/abs/2609.00313">Read paper on arXiv</a>
+        <a class="btn" href="https://arxiv.org/pdf/2609.00313">PDF</a>
+        <a class="btn" href="#cite">Cite</a>
+        <!-- When code or data is public, add: <a class="btn" href="REPO_URL">Code &amp; data</a> -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Breakout Interactive Cutoff + Prior-Citation Lever -->
+  <figure class="stage" id="task" aria-labelledby="task-title">
+    <div class="stage-top">
+      <div class="stage-title"><strong id="task-title">How MUSES works</strong>Interactive walkthrough</div>
+      <div class="stage-ctls" id="task-ctls" hidden>
+        <button type="button" class="lever" id="btn-reveal" aria-pressed="false" aria-controls="future-refs">1. Reveal next paper’s references</button>
+        <button type="button" class="lever tier-lever" id="btn-new" aria-pressed="false" disabled>2. Exclude already-cited papers</button>
+      </div>
+    </div>
+    <div class="stage-body">
+      <div class="pane">
+        <p class="pane-kicker mono">Input · Before the project</p>
+        <p class="pane-head">Past publications</p>
+        <div class="doc-row" aria-hidden="true">
+          <div class="doc-ico prior-src" title="Earlier paper that cited Paper A"></div>
+          <div class="doc-ico"></div>
+          <div class="doc-ico"></div>
+          <div class="doc-ico"></div>
+        </div>
+        <p class="pane-copy"><strong>Given:</strong> the researcher’s earlier papers and <strong>2.33M</strong> earlier candidate papers.</p>
+        <p class="pane-copy"><strong>Withheld:</strong> the next paper’s title, text, coauthors, and references.</p>
+      </div>
+      <div class="pane">
+        <p class="pane-kicker mono">Locked at cutoff</p>
+        <p class="pane-head">Top-5 ranked list</p>
+        <ol class="plist">
+          <li class="pitem hit prior"><span class="prank num">1</span>Paper A<span class="pbadge">already cited</span></li>
+          <li class="pitem"><span class="prank num">2</span>Paper B</li>
+          <li class="pitem hit"><span class="prank num">3</span>Paper C<span class="pbadge">first-time hit</span></li>
+          <li class="pitem"><span class="prank num">4</span>Paper D</li>
+          <li class="pitem hit"><span class="prank num">5</span>Paper E<span class="pbadge">first-time hit</span></li>
+        </ol>
+      </div>
+      <div class="cut-rule" aria-hidden="true"><span class="cut-pill mono">Cutoff</span></div>
+      <div class="pane">
+        <p class="pane-kicker mono">Observed later</p>
+        <p class="pane-head">Next paper’s references</p>
+        <div class="future-box">
+          <div class="veil"><span>Withheld from system</span></div>
+          <ol class="plist future-list" id="future-refs" aria-hidden="true">
+            <li class="pitem hit prior"><span class="prank num">•</span>Paper A<span class="pbadge">rank 1</span></li>
+            <li class="pitem miss"><span class="prank num">•</span>Paper X<span class="pbadge">outside top 5</span></li>
+            <li class="pitem hit"><span class="prank num">•</span>Paper C<span class="pbadge">rank 3</span></li>
+            <li class="pitem miss"><span class="prank num">•</span>Paper Y<span class="pbadge">outside top 5</span></li>
+            <li class="pitem hit"><span class="prank num">•</span>Paper E<span class="pbadge">rank 5</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+    <div class="stage-foot">
+      <span id="task-status" aria-live="polite"><strong>Locked at cutoff:</strong> Ranked from past papers alone. Reveal the next paper’s references to score the list without reordering.</span>
+      <noscript><span>Once locked, the next paper’s references (A, X, C, Y, E) are revealed for scoring; excluding already-cited works (like A) gives the primary first-time score.</span></noscript>
+      <span class="mono">Schematic</span>
+    </div>
+  </figure>
+
+  <details class="fold paperfig">
+    <summary><span class="lbl-shut">Show Figure 1 from the paper</span><span class="lbl-open">Hide Figure 1</span></summary>
+    <figure>
+      <img src="assets/paper-figure-1.png" width="1090" height="1075" loading="lazy" alt="Figure 1 of the MUSES paper: task setup (A), three evidence lenses across three tiers (B), and main findings (C).">
+      <figcaption>Figure 1 of the manuscript: retrieval contract (A), evidence × tier matrix (B), and headline findings (C). <a href="assets/paper-figure-1.png">Open full size</a>.</figcaption>
+    </figure>
+  </details>
+</div>
+
+<!-- =========================================================================
+     1 · WHY ASK AUTHORS? THREE EVIDENCE LENSES
+     ========================================================================= -->
+<section class="band" id="evidence" aria-labelledby="ev-title">
+  <div class="wrap">
+    <div class="rule-kicker mono"><span>01 · Why citations fall short</span></div>
+    <h2 id="ev-title">Citations show what a paper used—not what shaped it</h2>
+    <p class="prose">Reference lists mix core inspirations with routine tools and background—and leave some genuine influences uncited altogether. To measure real discovery rather than citation volume alone, we evaluate every system against <strong>three distinct kinds of evidence</strong>: bibliographies at scale, passages where a paper explicitly describes building on earlier work, and direct reports from corresponding authors across 57 journals.</p>
+
+    <div class="lenses">
+      <article class="lens" style="--lens-c:var(--bib)">
+        <div class="lens-head mono"><span>Bibliography</span><span>At scale</span></div>
+        <h3>Did the next paper cite it?</h3>
+        <p>References in the researcher’s next paper. Broad coverage across science, but cannot tell why a work was cited.</p>
+        <p class="lens-n num">140,278 test cases</p>
+      </article>
+      <article class="lens" style="--lens-c:var(--ctx)">
+        <div class="lens-head mono"><span>In-text mentions</span><span>In prose</span></div>
+        <h3>Does the text say it built on it?</h3>
+        <p>Passages where the paper explicitly describes extending a cited theory, method, or motivating open problem.</p>
+        <p class="lens-n num">6,659 first-time cases</p>
+      </article>
+      <article class="lens" style="--lens-c:var(--aut)">
+        <div class="lens-head mono"><span>Author reports</span><span>57 journals</span></div>
+        <h3>Did the authors name it?</h3>
+        <p>Direct replies from corresponding authors naming works that inspired their central hypothesis or method.</p>
+        <p class="lens-n num">1,633 cases (2,295 replies)</p>
+      </article>
+    </div>
+
+    <div class="blindspot" aria-label="Why citations and text alone miss author-named influences">
+      <div>
+        <div class="bs-head"><span class="bs-lbl">Author-named works missing from the bibliography</span><span class="bs-val num">10.6%</span></div>
+        <div class="bs-bar" aria-hidden="true"><i style="width:10.6%"></i></div>
+        <p class="bs-desc">Across 313 surveyed papers with complete reference lists, <strong>89 of 839</strong> author-named inspirations were never cited in the paper.</p>
+      </div>
+      <div>
+        <div class="bs-head"><span class="bs-lbl">Author-named works credited as building blocks in the text</span><span class="bs-val num">7.6%</span></div>
+        <div class="bs-bar" aria-hidden="true"><i style="width:7.6%"></i></div>
+        <p class="bs-desc">Among author-named works that are cited in the paper, only <strong>124 of 1,640</strong> are explicitly described in the text as shaping the study.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================================
+     2 · AUTHOR SURVEY & READING DEPTH (WAFFLE + TABLE 9 + FOLDED TABLE 21)
+     ========================================================================= -->
+<section class="band" id="survey" aria-labelledby="survey-title">
+  <div class="wrap">
+    <div class="rule-kicker mono"><span>02 · What past work can surface</span></div>
+    <h2 id="survey-title">Half of surveyed studies have a named inspiration in the top 100</h2>
+    <p class="prose">We asked corresponding authors which earlier works directly inspired their study’s core idea or method, collecting <strong>1,633 cases</strong>. From past publications alone, our baseline retriever (SPECTER2) places a named inspiration in the top 100 for <strong>52%</strong> of studies—counting all named works, including papers the author had cited before (seven of 24 systems top 50%). Switch the list size below to watch real genomics (<strong>#5</strong>) and behavioral (<strong>#37</strong>) inspirations appear—while a materials-science breakthrough (<strong>#132</strong>) sits just outside.</p>
+
+    <figure class="waffle-card" aria-label="Reading depth across surveyed cases and three real examples">
+      <div class="wc-head">
+        <strong>How far down the ranked list an inspiration appears</strong>
+        <span class="mono">SPECTER2 baseline · 2.60M candidate papers</span>
+      </div>
+      <div class="wc-layout">
+        <div>
+          <div class="k-seg" role="group" aria-label="Select list size" id="k-seg" hidden>
+            <button type="button" data-k="10" aria-pressed="false">Top 10</button>
+            <button type="button" data-k="100" aria-pressed="true">Top 100</button>
+            <button type="button" data-k="132" aria-pressed="false">Top 132</button>
+            <button type="button" data-k="1000" aria-pressed="false">Top 1,000</button>
+          </div>
+          <div class="wc-stat">
+            <span class="wc-big num" id="w-pct">51.6%</span>
+            <p id="w-copy" aria-live="polite">of <strong>1,633 surveyed papers</strong> have an author-named inspiration in the <strong>first 100 results</strong>. Example descriptions are generalized for privacy.</p>
+          </div>
+          <div class="case-list" id="case-list">
+            <div class="case-row hit" data-r="5">
+              <span class="rpill mono num">#5</span>
+              <span><b>Genomics:</b> Local-ancestry association study — <em>inspired by prior local-ancestry method</em></span>
+              <span class="cstate mono">in top 100</span>
+            </div>
+            <div class="case-row hit" data-r="37">
+              <span class="rpill mono num">#37</span>
+              <span><b>Behavioral:</b> Physical activity &amp; behavior change — <em>inspired by prior behavior-change theory</em></span>
+              <span class="cstate mono">in top 100</span>
+            </div>
+            <div class="case-row miss" data-r="132">
+              <span class="rpill mono num">#132</span>
+              <span><b>Materials:</b> Inverse design of hierarchical 3D architectures — <em>inspired by self-assembly pathway design</em></span>
+              <span class="cstate mono">outside top 100</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="waffle-meta mono">
+            <span>First 150 ranked papers (1 sq = 1 paper)</span>
+            <span id="w-label">2 of 3 example cases reached</span>
+          </div>
+          <div class="waffle" id="waffle" aria-hidden="true"></div>
+          <noscript><p style="font-size:0.83rem;color:var(--ink-2);margin-top:0.5rem">Surveyed papers with an author-named inspiration found: 34.2% (Top 10), 51.6% (Top 100), 71.1% (Top 1,000). Example cases rank #5, #37, and #132.</p></noscript>
+        </div>
+      </div>
+    </figure>
+
+    <details class="fold">
+      <summary><span class="lbl-shut">See survey retrieval across five scientific domains</span><span class="lbl-open">Hide five-domain breakdown</span></summary>
+      <div class="field-panel">
+        <div class="leg-row">
+          <span><i style="background:color-mix(in oklab,var(--aut) 36%,var(--bg))"></i>All named works (N = 1,633)</span>
+          <span><i style="background:var(--aut)"></i>First-time citations only (New, N = 904)</span>
+        </div>
+        <div class="frows">
+          <div><div class="frow-head"><strong>Life sciences</strong><span class="mono num">56.4% All · 35.2% New (n = 901)</span></div><div class="ftrack"><div class="fbar-all" style="--all:56.4"></div><div class="fbar-new" style="--new:35.2"></div></div></div>
+          <div><div class="frow-head"><strong>Health &amp; medicine</strong><span class="mono num">49.4% All · 22.0% New (n = 172)</span></div><div class="ftrack"><div class="fbar-all" style="--all:49.4"></div><div class="fbar-new" style="--new:22.0"></div></div></div>
+          <div><div class="frow-head"><strong>Physical sciences</strong><span class="mono num">46.9% All · 23.7% New (n = 337)</span></div><div class="ftrack"><div class="fbar-all" style="--all:46.9"></div><div class="fbar-new" style="--new:23.7"></div></div></div>
+          <div><div class="frow-head"><strong>Social sciences &amp; humanities</strong><span class="mono num">44.5% All · 30.8% New (n = 155)</span></div><div class="ftrack"><div class="fbar-all" style="--all:44.5"></div><div class="fbar-new" style="--new:30.8"></div></div></div>
+          <div><div class="frow-head"><strong>Computer science &amp; math</strong><span class="mono num">32.3% All · 15.9% New (n = 65)</span></div><div class="ftrack"><div class="fbar-all" style="--all:32.3"></div><div class="fbar-new" style="--new:15.9"></div></div></div>
+        </div>
+        <div class="ax-axis mono num"><span style="--p:0%">0%</span><span style="--p:14.29%">10%</span><span style="--p:28.57%">20%</span><span style="--p:42.86%">30%</span><span style="--p:57.14%">40%</span><span style="--p:71.43%">50%</span><span style="--p:85.71%">60%</span><span style="--p:100%">70%</span></div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- =========================================================================
+     3 · FINDING 1: PERSONAL SIGNAL (TABLE 2 + FIG 2A)
+     ========================================================================= -->
+<section class="band" id="personal" aria-labelledby="f1-title">
+  <div class="wrap">
+    <div class="rule-kicker mono"><span>03 · Why the signal is personal</span></div>
+    <h2 id="f1-title">At scale, past work anticipates <span class="nw">first-time</span> citations—and beats peers in the same field</h2>
+    <p class="prose">Does that signal hold at scale once we exclude papers the researcher had already cited—and is it truly personal, or just broad topic matching? Across <strong>134,314 test papers</strong>, every major retrieval family places a first-time citation in the top 100 for <strong>29.6–37.2%</strong> of papers, versus <strong>5.2%</strong> for recommending popular works. When we swap each researcher’s publications for three peers working on similar topics—using the exact same candidate pool and target paper—ranking quality stays <strong>6.4× higher</strong> with the researcher’s own record.</p>
+
+    <div class="two-col">
+      <div>
+        <p class="chart-title">Papers with a first-time citation in the top 100</p>
+        <p class="chart-sub mono">% of 134,314 test papers</p>
+        <div class="zchart" style="--max:50">
+          <div class="zgrid" aria-hidden="true"><i style="--p:0%"></i><i style="--p:20%"></i><i style="--p:40%"></i><i style="--p:60%"></i><i style="--p:80%"></i><i style="--p:100%"></i></div>
+          <div class="zrows">
+            <div class="zrow"><div class="zname">Personalized PageRank<small>citation network</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:37.18"></div></div><span class="zval num">37.2%</span></div></div>
+            <div class="zrow"><div class="zname">GritLM-7B<small>text embeddings</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:35.52"></div></div><span class="zval num">35.5%</span></div></div>
+            <div class="zrow"><div class="zname">Qwen3-Embedding-8B<small>text embeddings</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:32.51"></div></div><span class="zval num">32.5%</span></div></div>
+            <div class="zrow ref"><div class="zname">SPECTER2-Proximity<small>scientific embeddings (baseline)</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:32.28"></div></div><span class="zval num">32.3%</span></div></div>
+            <div class="zrow"><div class="zname">SPLADE<small>sparse neural</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:29.85"></div></div><span class="zval num">29.9%</span></div></div>
+            <div class="zrow"><div class="zname">BM25<small>keyword matching</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:29.71"></div></div><span class="zval num">29.7%</span></div></div>
+            <div class="zrow"><div class="zname">Linear-Proximity<small>trained on MUSES</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:29.57"></div></div><span class="zval num">29.6%</span></div></div>
+            <div class="zrow pop"><div class="zname">Popularity<small>most-cited papers only</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:5.21"></div></div><span class="zval num">5.2%</span></div></div>
+          </div>
+          <div class="zaxis-wrap"><div class="ax-axis mono num"><span style="--p:0%">0%</span><span style="--p:20%">10%</span><span style="--p:40%">20%</span><span style="--p:60%">30%</span><span style="--p:80%">40%</span><span style="--p:100%">50%</span></div></div>
+        </div>
+      </div>
+
+      <div class="dumb-card">
+        <p class="chart-title">Own history vs. three peers in the same field</p>
+        <p class="chart-sub mono">Ranking quality across top 1,000 results (nDCG)</p>
+        <div class="leg-row">
+          <span><i style="background:var(--surface-raised);border:2px solid var(--ink-2)"></i>3 matched peers</span>
+          <span><i style="background:var(--bib)"></i>Own history</span>
+        </div>
+        <div class="dumb-plot">
+          <div class="dumb-grid" aria-hidden="true"><i style="--p:0%"></i><i style="--p:25%"></i><i style="--p:50%"></i><i style="--p:75%"></i><i style="--p:100%"></i></div>
+          <div class="dumb-rows">
+            <div class="dumb-row" style="--a:0.0172;--b:0.1286">
+              <div class="dumb-lbl">All citations<small class="num">N = 130,937</small></div>
+              <div class="dumb-lane"><div class="dumb-span"></div><span class="dumb-ratio mono">7.5×</span><div class="dumb-pt matched"></div><div class="dumb-pt own"></div></div>
+            </div>
+            <div class="dumb-row" style="--a:0.0155;--b:0.0993">
+              <div class="dumb-lbl">First-time<small class="num">N = 130,171</small></div>
+              <div class="dumb-lane"><div class="dumb-span"></div><span class="dumb-ratio mono">6.4×</span><div class="dumb-pt matched"></div><div class="dumb-pt own"></div></div>
+            </div>
+            <div class="dumb-row" style="--a:0.0141;--b:0.0906">
+              <div class="dumb-lbl">New to coauthors<small class="num">N = 129,063</small></div>
+              <div class="dumb-lane"><div class="dumb-span"></div><span class="dumb-ratio mono">6.4×</span><div class="dumb-pt matched"></div><div class="dumb-pt own"></div></div>
+            </div>
+          </div>
+          <div class="dumb-axis-wrap"><div class="ax-axis mono num"><span style="--p:0%">0.00</span><span style="--p:25%">0.04</span><span style="--p:50%">0.08</span><span style="--p:75%">0.12</span><span style="--p:100%">0.16</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================================
+     4 · FINDING 2: THE DISCOVERY CEILING (TIERS, POOLING, COVERAGE)
+     ========================================================================= -->
+<section class="band" id="ceiling" aria-labelledby="f2-title">
+  <div class="wrap">
+    <div class="rule-kicker mono"><span>04 · Where history hits a wall</span></div>
+    <h2 id="f2-title">Discovery drops for <span class="nw">first-time</span> citations—and 24 systems combined still miss 36–58%</h2>
+    <p class="prose">Resurfacing familiar papers is much easier than discovering unfamiliar ones. Removing works the researcher already cited drops survey discovery from <strong>50%</strong> to <strong>30%</strong>—a drop that repeats across all three evidence sources and deepens when coauthors’ citations are excluded too. Even pooling the top 100 results from <strong>all 24 systems</strong> still leaves <strong>36–58%</strong> of first-time cases unfound, and any single list surfaces an entry point rather than a full reading list.</p>
+
+    <div class="ceiling-grid">
+      <div>
+        <p class="chart-title">Drop when removing already-cited papers</p>
+        <p class="chart-sub mono">% found in top 100 · SPECTER2 baseline</p>
+        <div class="leg-row">
+          <span><i style="background:oklch(0.19 0.012 260 / 0.35)"></i>All citations</span>
+          <span><i style="background:var(--ink)"></i>First-time</span>
+          <span><i style="background:oklch(0.19 0.012 260 / 0.68)"></i>New to coauthors</span>
+        </div>
+        <div class="pool-rows">
+          <div>
+            <div class="prow-top"><strong><i class="dot" style="background:var(--aut)"></i>Author reports</strong><span class="mono num">50.0% → 29.9% → 28.1%</span></div>
+            <div class="m-bars" style="--c:var(--aut);gap:0.3rem">
+              <div class="m-track six"><div class="m-fill solid" style="width:calc(50.0 / 60 * 100%);opacity:0.42"></div></div>
+              <div class="m-track six"><div class="m-fill solid" style="width:calc(29.87 / 60 * 100%)"></div></div>
+              <div class="m-track six"><div class="m-fill solid" style="width:calc(28.12 / 60 * 100%);opacity:0.75"></div></div>
+            </div>
+            <p class="mono" style="font-size:0.7rem;color:var(--ink-3);margin-top:0.22rem">All (1,330) · First-time (904) · New to coauthors (665)</p>
+          </div>
+          <div>
+            <div class="prow-top"><strong><i class="dot" style="background:var(--bib)"></i>Bibliography</strong><span class="mono num">37.4% → 32.3% → 29.0%</span></div>
+            <div class="m-bars" style="--c:var(--bib);gap:0.3rem">
+              <div class="m-track six"><div class="m-fill solid" style="width:calc(37.43 / 60 * 100%);opacity:0.42"></div></div>
+              <div class="m-track six"><div class="m-fill solid" style="width:calc(32.28 / 60 * 100%)"></div></div>
+              <div class="m-track six"><div class="m-fill solid" style="width:calc(28.99 / 60 * 100%);opacity:0.75"></div></div>
+            </div>
+            <p class="mono" style="font-size:0.7rem;color:var(--ink-3);margin-top:0.22rem">All (135,111) · First-time (134,314) · New to coauthors (133,166)</p>
+          </div>
+          <div>
+            <div class="prow-top"><strong><i class="dot" style="background:var(--ctx)"></i>In-text mentions</strong><span class="mono num">22.8% → 15.3% → 14.1%</span></div>
+            <div class="m-bars" style="--c:var(--ctx);gap:0.3rem">
+              <div class="m-track six"><div class="m-fill solid" style="width:calc(22.82 / 60 * 100%);opacity:0.42"></div></div>
+              <div class="m-track six"><div class="m-fill solid" style="width:calc(15.26 / 60 * 100%)"></div></div>
+              <div class="m-track six"><div class="m-fill solid" style="width:calc(14.08 / 60 * 100%);opacity:0.75"></div></div>
+            </div>
+            <p class="mono" style="font-size:0.7rem;color:var(--ink-3);margin-top:0.22rem">All (7,848) · First-time (6,659) · New to coauthors (5,666)</p>
+          </div>
+        </div>
+        <div class="ax-axis mono num"><span style="--p:0%">0%</span><span style="--p:16.67%">10%</span><span style="--p:33.33%">20%</span><span style="--p:50%">30%</span><span style="--p:66.67%">40%</span><span style="--p:83.33%">50%</span><span style="--p:100%">60%</span></div>
+      </div>
+
+      <div>
+        <p class="chart-title">Best single system vs. all 24 systems combined</p>
+        <p class="chart-sub mono">First-time targets · % found in top 100</p>
+        <div class="leg-row">
+          <span><i style="background:var(--ink)"></i>Best single system</span>
+          <span><i style="background:oklch(0.19 0.012 260 / 0.30)"></i>Added by pooling all 24</span>
+        </div>
+        <div class="pool-rows">
+          <div style="--c:var(--bib)">
+            <div class="prow-top"><strong><i class="dot" style="background:var(--bib)"></i>Bibliography</strong><span class="mono num">37.4% → <b>63.5%</b> (36.5% missed)</span></div>
+            <div class="ptrack"><div class="pbest" style="--best:37.4"></div><div class="padd" style="--add:26.1"></div></div>
+          </div>
+          <div style="--c:var(--aut)">
+            <div class="prow-top"><strong><i class="dot" style="background:var(--aut)"></i>Author reports</strong><span class="mono num">36.2% → <b>59.4%</b> (40.6% missed)</span></div>
+            <div class="ptrack"><div class="pbest" style="--best:36.2"></div><div class="padd" style="--add:23.2"></div></div>
+          </div>
+          <div style="--c:var(--ctx)">
+            <div class="prow-top"><strong><i class="dot" style="background:var(--ctx)"></i>In-text mentions</strong><span class="mono num">22.5% → <b>41.9%</b> (58.1% missed)</span></div>
+            <div class="ptrack"><div class="pbest" style="--best:22.5"></div><div class="padd" style="--add:19.4"></div></div>
+          </div>
+        </div>
+        <div class="ax-axis mono num"><span style="--p:0%">0%</span><span style="--p:20%">20%</span><span style="--p:40%">40%</span><span style="--p:60%">60%</span><span style="--p:80%">80%</span><span style="--p:100%">100%</span></div>
+
+        <div class="scroll-x" style="margin-top:1.55rem" tabindex="0" role="region" aria-label="Entry points vs complete reading lists">
+          <table class="plain">
+            <caption>Entry points vs. complete reading lists<span>First-time citations (134,314 papers) · SPECTER2 baseline</span></caption>
+            <thead><tr><th scope="col">Measure</th><th class="num" scope="col">Top 10</th><th class="num" scope="col">Top 100</th><th class="num" scope="col">Top 1,000</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Papers with ≥1 new reference found</th><td class="num">21.48%</td><td class="num">32.28%</td><td class="num">51.86%</td></tr>
+              <tr><th scope="row">Share of all new references found</th><td class="num">4.98%</td><td class="num">9.45%</td><td class="num">21.06%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================================
+     5 · FINDING 3: HINDSIGHT CLUES + OPEN QUESTION
+     ========================================================================= -->
+<section class="band" id="hindsight" aria-labelledby="f3-title">
+  <div class="wrap">
+    <div class="rule-kicker mono"><span>05 · What is missing—and what comes next</span></div>
+    <h2 id="f3-title">Project clues narrow the gap in hindsight</h2>
+    <p class="prose">Why do 24 diverse systems still miss more than a third of unfamiliar targets? Because past publications cannot see the emerging project’s direction. Keeping the cutoff, candidate pool, and past papers identical, we add the finished paper’s <strong>title</strong>, then its <strong>abstract</strong>, in hindsight. For first-time targets, adding the title raises top-100 discovery by <strong>7–21 percentage points</strong>, and the abstract adds another <strong>10–12 points</strong>—gains that hold across neural and keyword systems even when the title and abstract never name the target paper.</p>
+
+    <div class="seg-bar">
+      <div class="seg" role="group" aria-label="Select system for hindsight comparison" id="hs-ret" hidden>
+        <button type="button" data-r="spec" aria-pressed="true">SPECTER2-Proximity</button>
+        <button type="button" data-r="grit" aria-pressed="false">GritLM-7B</button>
+        <button type="button" data-r="bm25" aria-pressed="false">BM25</button>
+      </div>
+      <span class="mono" style="font-size:0.74rem;color:var(--ink-2)">First-time targets · % found in top 100 · Striped = hindsight</span>
+    </div>
+
+    <div class="multiples" id="hs-mults">
+      <div>
+        <div class="mult-head"><h3><i class="dot" style="background:var(--bib)"></i>Bibliography</h3><span class="mono num">N = 134,314</span></div>
+        <div class="m-bars" style="--c:var(--bib)">
+          <div class="m-row"><div class="m-lbl"><span>Past papers only</span><b class="num" data-hv="bib-0">32.3%</b></div><div class="m-track"><div class="m-fill solid" data-hb="bib-0" style="--v:32.3"></div></div></div>
+          <div class="m-row"><div class="m-lbl"><span>+ Paper title <small>(hindsight)</small></span><b class="num" data-hv="bib-1">53.6%</b></div><div class="m-track"><div class="m-fill hatch" data-hb="bib-1" style="--v:53.6"></div></div></div>
+          <div class="m-row"><div class="m-lbl"><span>+ Title &amp; abstract <small>(hindsight)</small></span><b class="num" data-hv="bib-2">65.4%</b></div><div class="m-track"><div class="m-fill hatch" data-hb="bib-2" style="--v:65.4"></div></div></div>
+        </div>
+        <div class="ax-axis mono num"><span style="--p:0%">0%</span><span style="--p:25%">20%</span><span style="--p:50%">40%</span><span style="--p:75%">60%</span><span style="--p:100%">80%</span></div>
+      </div>
+      <div>
+        <div class="mult-head"><h3><i class="dot" style="background:var(--aut)"></i>Author reports</h3><span class="mono num">N = 700</span></div>
+        <div class="m-bars" style="--c:var(--aut)">
+          <div class="m-row"><div class="m-lbl"><span>Past papers only</span><b class="num" data-hv="aut-0">29.7%</b></div><div class="m-track"><div class="m-fill solid" data-hb="aut-0" style="--v:29.7"></div></div></div>
+          <div class="m-row"><div class="m-lbl"><span>+ Paper title <small>(hindsight)</small></span><b class="num" data-hv="aut-1">36.9%</b></div><div class="m-track"><div class="m-fill hatch" data-hb="aut-1" style="--v:36.9"></div></div></div>
+          <div class="m-row"><div class="m-lbl"><span>+ Title &amp; abstract <small>(hindsight)</small></span><b class="num" data-hv="aut-2">47.0%</b></div><div class="m-track"><div class="m-fill hatch" data-hb="aut-2" style="--v:47.0"></div></div></div>
+        </div>
+        <div class="ax-axis mono num"><span style="--p:0%">0%</span><span style="--p:25%">20%</span><span style="--p:50%">40%</span><span style="--p:75%">60%</span><span style="--p:100%">80%</span></div>
+      </div>
+      <div>
+        <div class="mult-head"><h3><i class="dot" style="background:var(--ctx)"></i>In-text mentions</h3><span class="mono num">N = 6,659</span></div>
+        <div class="m-bars" style="--c:var(--ctx)">
+          <div class="m-row"><div class="m-lbl"><span>Past papers only</span><b class="num" data-hv="ctx-0">15.3%</b></div><div class="m-track"><div class="m-fill solid" data-hb="ctx-0" style="--v:15.3"></div></div></div>
+          <div class="m-row"><div class="m-lbl"><span>+ Paper title <small>(hindsight)</small></span><b class="num" data-hv="ctx-1">24.9%</b></div><div class="m-track"><div class="m-fill hatch" data-hb="ctx-1" style="--v:24.9"></div></div></div>
+          <div class="m-row"><div class="m-lbl"><span>+ Title &amp; abstract <small>(hindsight)</small></span><b class="num" data-hv="ctx-2">35.4%</b></div><div class="m-track"><div class="m-fill hatch" data-hb="ctx-2" style="--v:35.4"></div></div></div>
+        </div>
+        <div class="ax-axis mono num"><span style="--p:0%">0%</span><span style="--p:25%">20%</span><span style="--p:50%">40%</span><span style="--p:75%">60%</span><span style="--p:100%">80%</span></div>
+      </div>
+    </div>
+
+    <noscript>
+      <table class="plain" style="margin-top:1.4rem">
+        <caption>Table 23 · Hindsight New-tier Hit@100</caption>
+        <thead><tr><th scope="col">Retriever</th><th class="num" scope="col">Bib (H / +T / +T+A)</th><th class="num" scope="col">Author</th><th class="num" scope="col">Context</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">SPECTER2-K16</th><td class="num">32.3 / 53.6 / 65.4%</td><td class="num">29.7 / 36.9 / 47.0%</td><td class="num">15.3 / 24.9 / 35.4%</td></tr>
+          <tr><th scope="row">GritLM-7B K16</th><td class="num">35.5 / 62.2 / 75.1%</td><td class="num">35.7 / 43.4 / 55.0%</td><td class="num">17.0 / 31.3 / 45.5%</td></tr>
+          <tr><th scope="row">BM25 Compact</th><td class="num">29.7 / 40.2 / 77.4%</td><td class="num">27.0 / 37.1 / 68.4%</td><td class="num">12.4 / 17.0 / 41.9%</td></tr>
+        </tbody>
+      </table>
+    </noscript>
+
+    <div class="open-question" id="next">
+      <h3>Could a working title help while a project is taking shape?</h3>
+      <p>Finished text does not exist when a study begins, but a researcher can often offer a working title or two sentences. Testing whether those few words pull works like the self-assembly study (<strong>#132</strong> above) into the first 100 results prospectively—and change what scientists read—requires a <strong>live user study</strong>; MUSES sets the retrospective baseline.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================================
+     6 · ALL 24 RETRIEVER CONFIGURATIONS & RELATED BENCHMARKS
+     ========================================================================= -->
+<section class="band" id="explorer" aria-labelledby="xp-heading">
+  <div class="wrap">
+    <div class="rule-kicker mono"><span>06 · Explore the benchmark</span></div>
+    <h2 id="xp-heading">Explore all 24 systems</h2>
+    <p class="prose">Compare every tested system across all three evidence sources, target filters, and list sizes. Notice below that no single approach leads everywhere: on <strong>author reports</strong> (shown by default), a fine-tuned embedding model (Qwen3-LoRA) leads, whereas <strong>text embeddings</strong> (GritLM-7B) lead on bibliographies and <strong>citation networks</strong> (Personalized PageRank) lead on in-text mentions.</p>
+
+    <div class="xp-card" id="xp">
+      <div class="xp-ctl" id="xp-ctl" hidden>
+        <div class="ctl-grp">
+          <span class="ctl-lbl" id="xl-ev" aria-hidden="true">Evidence</span>
+          <div class="seg" role="group" aria-labelledby="xl-ev" data-g="ev">
+            <button type="button" data-v="bib" aria-pressed="false">Bibliography</button>
+            <button type="button" data-v="ctx" aria-pressed="false">In-text mentions</button>
+            <button type="button" data-v="aut" aria-pressed="true">Author reports</button>
+          </div>
+        </div>
+        <div class="ctl-grp">
+          <span class="ctl-lbl" id="xl-tier" aria-hidden="true">Target filter</span>
+          <div class="seg" role="group" aria-labelledby="xl-tier" data-g="tier">
+            <button type="button" data-v="All" aria-pressed="false">All named</button>
+            <button type="button" data-v="Next" aria-pressed="false">All citations</button>
+            <button type="button" data-v="New" aria-pressed="true">First-time</button>
+            <button type="button" data-v="Isolated" aria-pressed="false">New to coauthors</button>
+          </div>
+        </div>
+        <div class="ctl-grp">
+          <span class="ctl-lbl" id="xl-k" aria-hidden="true">List size</span>
+          <div class="seg" role="group" aria-labelledby="xl-k" data-g="k">
+            <button type="button" data-v="0" aria-pressed="false">Top 10</button>
+            <button type="button" data-v="1" aria-pressed="true">Top 100</button>
+            <button type="button" data-v="2" aria-pressed="false">Top 1,000</button>
+          </div>
+        </div>
+        <div class="ctl-grp">
+          <span class="ctl-lbl" id="xl-ord" aria-hidden="true">Sort</span>
+          <div class="seg" role="group" aria-labelledby="xl-ord" data-g="ord">
+            <button type="button" data-v="val" aria-pressed="true">Highest first</button>
+            <button type="button" data-v="paper" aria-pressed="false">By method</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="leg-row" aria-label="Method family key">
+        <span><i style="background:var(--fam-dense)"></i>Text embeddings</span>
+        <span><i style="background:var(--fam-graph)"></i>Citation network</span>
+        <span><i style="background:var(--fam-sup)"></i>Trained on MUSES</span>
+        <span><i style="background:var(--fam-lex)"></i>Keyword / sparse</span>
+        <span><i style="background:var(--fam-pop)"></i>Popularity</span>
+      </div>
+
+      <div class="xp-head">
+        <b id="xp-title">Papers with a target in the first 100 results</b>
+        <span id="xp-sub">Author reports · First-time targets · 904 papers · Scale 0–40%</span>
+      </div>
+      <div class="xp-table-wrap">
+        <div class="xp-grid" id="xp-grid" aria-hidden="true"><i style="--p:0%"></i><i style="--p:25%"></i><i style="--p:50%"></i><i style="--p:75%"></i><i style="--p:100%"></i></div>
+        <table class="xp-table" id="xp-table" aria-labelledby="xp-title" aria-describedby="xp-sub">
+          <tbody id="xp-rows">
+<!-- results-rows:start -->
+            <tr class="xp-row fam-sup"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Qwen3-Embedding-8B (LoRA)<small>best match to any earlier paper</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:90.4"></i></div><b class="num">36.17%</b></div></td></tr>
+            <tr class="xp-row fam-dense"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>GritLM-7B<small>16 clusters of earlier papers</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:86.5"></i></div><b class="num">34.62%</b></div></td></tr>
+            <tr class="xp-row fam-dense"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Qwen3-Embedding-8B<small>best match to any earlier paper</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:86.3"></i></div><b class="num">34.51%</b></div></td></tr>
+            <tr class="xp-row fam-dense"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Qwen3-Embedding-8B<small>16 clusters of earlier papers</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:83.8"></i></div><b class="num">33.52%</b></div></td></tr>
+            <tr class="xp-row fam-dense"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>SPECTER2-Proximity<small>best match to any earlier paper</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:78.8"></i></div><b class="num">31.53%</b></div></td></tr>
+            <tr class="xp-row fam-dense"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>GritLM-7B<small>earlier papers averaged</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:77.7"></i></div><b class="num">31.08%</b></div></td></tr>
+            <tr class="xp-row fam-dense"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Qwen3-Embedding-8B<small>short text query</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:74.7"></i></div><b class="num">29.87%</b></div></td></tr>
+            <tr class="xp-row fam-dense is-ref"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>SPECTER2-Proximity<small>16 clusters of earlier papers · ref.</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:74.7"></i></div><b class="num">29.87%</b></div></td></tr>
+            <tr class="xp-row fam-sup xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>SPECTER2-Proximity (fine-tuned)<small>best match to any earlier paper</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:74.1"></i></div><b class="num">29.65%</b></div></td></tr>
+            <tr class="xp-row fam-lex xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>BM25<small>text query, no length cap</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:73.3"></i></div><b class="num">29.31%</b></div></td></tr>
+            <tr class="xp-row fam-dense xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>SciNCL<small>16 clusters of earlier papers</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:64.4"></i></div><b class="num">25.77%</b></div></td></tr>
+            <tr class="xp-row fam-lex xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>BM25<small>short text query</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:63.6"></i></div><b class="num">25.44%</b></div></td></tr>
+            <tr class="xp-row fam-sup xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Linear-Proximity + neighbours<small>16 clusters of earlier papers</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:61.4"></i></div><b class="num">24.56%</b></div></td></tr>
+            <tr class="xp-row fam-sup xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Linear-Proximity<small>16 clusters of earlier papers</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:60.6"></i></div><b class="num">24.23%</b></div></td></tr>
+            <tr class="xp-row fam-sup xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Linear-Proximity (control)<small>16 clusters of earlier papers</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:60.3"></i></div><b class="num">24.12%</b></div></td></tr>
+            <tr class="xp-row fam-lex xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>SPLADE<small>short text query</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:58.1"></i></div><b class="num">23.23%</b></div></td></tr>
+            <tr class="xp-row fam-dense xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>SPECTER2-Proximity<small>earlier papers averaged</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:49.8"></i></div><b class="num">19.91%</b></div></td></tr>
+            <tr class="xp-row fam-dense xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>SciNCL<small>earlier papers averaged</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:49.2"></i></div><b class="num">19.69%</b></div></td></tr>
+            <tr class="xp-row fam-graph xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Personalized PageRank<small>citation graph</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:45.1"></i></div><b class="num">18.03%</b></div></td></tr>
+            <tr class="xp-row fam-graph xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Adamic–Adar<small>citation graph</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:39.8"></i></div><b class="num">15.93%</b></div></td></tr>
+            <tr class="xp-row fam-graph xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Bibliographic coupling<small>citation graph</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:39.0"></i></div><b class="num">15.60%</b></div></td></tr>
+            <tr class="xp-row fam-dense xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>LateOn<small>matched title by title</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:25.2"></i></div><b class="num">10.07%</b></div></td></tr>
+            <tr class="xp-row fam-graph xp-extra"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Co-citation<small>citation graph</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:17.2"></i></div><b class="num">6.86%</b></div></td></tr>
+            <tr class="xp-row fam-pop"><th scope="row"><span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>Popularity<small>no earlier papers</small></span></span></th><td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:0.8"></i></div><b class="num">0.33%</b></div></td></tr>
+<!-- results-rows:end -->
+          </tbody>
+        </table>
+        <div class="xp-axis-wrap"><div class="ax-axis mono num" id="xp-ticks"><span style="--p:0%">0%</span><span style="--p:25%">10%</span><span style="--p:50%">20%</span><span style="--p:75%">30%</span><span style="--p:100%">40%</span></div></div>
+      </div>
+
+      <div class="xp-foot">
+        <p class="xp-readout" id="xp-read" aria-live="polite"></p>
+        <button type="button" class="btn" id="xp-more" aria-expanded="false" hidden>Show all 24 systems</button>
+      </div>
+    </div>
+
+    <p class="note-line">MUSES is a retrospective benchmark; robustness checks and limitations are detailed in <a href="https://arxiv.org/abs/2609.00313">the paper</a>. We have not yet released code or data.</p>
+
+    <details class="fold">
+      <summary><span class="lbl-shut">Compare MUSES with 7 related benchmarks</span><span class="lbl-open">Hide related benchmarks</span></summary>
+      <div class="scroll-x" style="margin-top:1rem" tabindex="0" role="region" aria-label="Comparison with related benchmarks">
+        <table class="plain wide-table">
+          <caption>Condensed from Table 1. “Partly” marks related but non-equivalent evidence.</caption>
+          <thead>
+            <tr><th scope="col">Benchmark</th><th scope="col">System input</th><th class="num" scope="col">Candidates</th><th scope="col">Evaluated against</th><th scope="col">No project input</th><th scope="col">Excludes prior cites</th><th scope="col">Beyond citations</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">SciDocs (cite)</th><td>Citing paper</td><td class="num">30 / query</td><td>Its own references</td><td>No</td><td>No</td><td>No</td></tr>
+            <tr><th scope="row">RELISH</th><td>Seed article</td><td class="num">Ranked lists</td><td>Relevance to seed</td><td>No</td><td>No</td><td>Partly</td></tr>
+            <tr><th scope="row">LitSearch</th><td>Search question</td><td class="num">64K</td><td>Matching papers</td><td>No</td><td>No</td><td>No</td></tr>
+            <tr><th scope="row">CiteRAG</th><td>Abstract or draft</td><td class="num">554K</td><td>Its own references</td><td>No</td><td>No</td><td>No</td></tr>
+            <tr><th scope="row">ResearchBench</th><td>Question &amp; survey</td><td class="num">75 / target</td><td>Its inspirations</td><td>No</td><td>No</td><td>Partly</td></tr>
+            <tr><th scope="row">Sugiyama &amp; Kan</th><td>Own papers</td><td class="num">597</td><td>Relevance to interests</td><td>Yes</td><td>No</td><td>Partly</td></tr>
+            <tr><th scope="row">TAPRec</th><td>Dated own papers</td><td class="num">Sampled</td><td>Recently cited papers</td><td>Yes</td><td>No</td><td>No</td></tr>
+            <tr class="us"><th scope="row">MUSES</th><td>Own papers only</td><td class="num">2.33M</td><td>Citations, in-text mentions, author reports</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- =========================================================================
+     7 · VERBATIM ABSTRACT & CITATION (GOOGLE SCHOLAR ELIGIBLE)
+     ========================================================================= -->
+<section class="band" id="abstract" aria-labelledby="abs-title">
+  <div class="wrap">
+    <div class="rule-kicker mono"><span>07 · Abstract &amp; citation</span></div>
+    <h2 id="abs-title">Abstract</h2>
+    <p class="abstract-body">Some of the work that shapes a researcher’s next paper is not something they went looking for: it may arrive before the project has a question anyone could search for. How much of it can be anticipated from a researcher’s past publications alone? We introduce MUSES, a benchmark of 1.04 million cases built from the Semantic Scholar Open Research Corpus (S2ORC), of which 140,278 form the held-out test split. Given a researcher’s papers before a cutoff, a system ranks 2.33 million earlier candidates for their next paper and is scored primarily on works the researcher had not cited before. Because citations alone do not show what shaped a paper, we also asked authors directly which works shaped or inspired their papers, yielding 1,633 author-collected evaluable cases, a distinct construct from the citation-based targets. A classifier grounded in human coding adds citation contexts where the next paper describes building on a work. Across lexical, dense and citation-graph retrievers and supervised models, we find that a researcher’s past provides a useful guide to their next paper’s literature, but retrieval becomes harder for works they had not previously cited. In the main comparison, history-based retrievers place a newly cited work in their top 100 for 30–37% of cases, against 5% for popularity. Among author-collected cases, one retriever finds a work the authors themselves named in 52% of cases (30% when targets exclude works the researcher previously cited). The researcher’s own history also outperforms histories from topically similar researchers. For works the researcher had not previously cited, even pooling the evaluated rankings leaves 36–58% of cases without a target in any top-100 list, across citation-based and author-reported targets. Information about the project helps narrow this gap: in hindsight, adding the next paper’s title improves retrieval, and adding its abstract improves it further. MUSES provides a benchmark for developing systems that help researchers discover literature relevant to their next project.</p>
+
+    <div class="cite-block" id="cite">
+      <h3>Cite this work</h3>
+      <p class="prose">Rohan Pandey, Sunjae Kwon, and Hong Yu. 2026. MUSES: Retrieving the Literature That Shapes a Researcher’s Next Paper. <a href="https://arxiv.org/abs/2609.00313">arXiv:2609.00313</a>.</p>
+<pre class="bib" id="bibtex" tabindex="0">@misc{pandey2026muses,
+  title         = {{MUSES}: Retrieving the Literature That Shapes a Researcher's Next Paper},
+  author        = {Pandey, Rohan and Kwon, Sunjae and Yu, Hong},
+  year          = {2026},
+  eprint        = {2609.00313},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.IR},
+  url           = {https://arxiv.org/abs/2609.00313}
+}</pre>
+      <div class="copy-row">
+        <button type="button" class="btn" id="copy-bib" hidden>Copy BibTeX</button>
+        <span class="copy-msg" id="copy-msg" role="status"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- results-data:start -->
+<script type="application/json" id="results-data">{"bib":{"tiers":["Next","New","Isolated"],"n":["135,111","134,314","133,166"],"rows":[["Popularity","—","2.96","7.01","14.65","1.77","5.21","12.10","0.72","2.50","7.18"],["BM25","Compact","22.24","33.96","51.59","17.44","29.71","48.79","15.23","26.79","45.87"],["BM25","Uncapped","26.50","36.90","53.73","20.95","32.48","51.04","18.26","29.31","48.24"],["SPLADE","Compact","22.73","34.21","51.55","18.06","29.85","48.57","15.82","26.85","45.70"],["Qwen3-Embedding-8B","Compact","22.54","36.66","56.64","17.74","32.51","54.39","15.56","29.48","51.75"],["Qwen3-Embedding-8B","K16","28.68","39.26","56.58","22.38","34.25","54.00","19.55","30.97","51.18"],["GritLM-7B","K1","27.85","41.66","61.46","22.08","37.41","59.35","19.22","33.96","56.75"],["GritLM-7B","K16","29.23","40.40","58.93","22.93","35.52","56.44","20.05","32.22","53.74"],["SPECTER2-Proximity","K1","19.06","32.41","51.65","14.25","27.90","48.83","12.20","24.74","45.72"],["SPECTER2-Proximity","K16","27.47","37.43","54.77","21.48","32.28","51.86","18.70","28.99","48.79"],["SciNCL","K1","17.25","30.94","51.11","12.62","26.56","48.33","10.69","23.47","45.38"],["SciNCL","K16","26.50","35.37","51.95","20.73","30.28","48.92","17.97","27.02","46.02"],["LateOn","Title max","15.07","23.92","39.06","11.25","20.28","36.23","9.74","18.18","33.84"],["Personalized PageRank","Citations","33.31","46.25","61.95","20.00","37.18","59.3","17.17","31.05","54.1"],["Co-citation","Citations","14.55","23.70","27.29","4.24","12.91","18.18","1.73","6.56","11.06"],["Bibliographic coupling","Citations","19.45","31.24","43.28","12.99","25.87","39.61","10.53","22.31","36.12"],["Adamic–Adar","Citations","24.10","37.87","49.81","14.77","31.19","46.36","11.52","25.88","41.62"],["SPECTER2-Proximity","MaxSim","27.62","37.46","54.78","21.65","32.29","51.83","18.85","28.99","48.76"],["Qwen3-Embedding-8B","MaxSim","28.81","39.25","56.55","22.50","34.21","53.94","19.65","30.94","51.10"],["Linear-Proximity","K16","25.14","34.51","52.08","19.63","29.57","48.99","17.04","26.30","45.92"],["Linear-Proximity + neighbours","K16","24.82","34.77","52.42","19.30","29.68","49.23","16.72","26.36","46.04"],["Linear-Proximity (control)","K16","25.12","34.52","52.09","19.61","29.57","49.00","17.02","26.30","45.93"],["SPECTER2-Proximity (fine-tuned)","MaxSim","26.93","36.47","55.11","21.31","31.70","52.19","18.48","28.29","49.21"],["Qwen3-Embedding-8B (LoRA)","MaxSim","28.92","40.95","61.20","23.22","36.42","58.69","20.20","32.92","55.81"]]},"ctx":{"tiers":["Next","New","Isolated"],"n":["7,848","6,659","5,666"],"rows":[["Popularity","—","1.36","3.03","7.76","0.93","2.30","6.64","0.51","1.11","3.83"],["BM25","Compact","10.92","18.30","30.54","6.91","12.43","23.47","6.72","11.72","21.80"],["BM25","Uncapped","13.81","21.06","32.93","9.03","14.60","25.87","8.37","13.25","23.88"],["SPLADE","Compact","11.38","19.20","31.03","7.61","13.31","23.64","7.54","12.60","21.81"],["Qwen3-Embedding-8B","Compact","12.95","24.38","43.60","8.02","16.40","35.94","7.64","15.39","33.00"],["Qwen3-Embedding-8B","K16","16.02","26.36","43.35","10.18","17.50","34.55","9.58","15.95","31.66"],["GritLM-7B","K1","14.93","25.99","43.08","9.36","18.04","35.44","8.95","16.64","32.85"],["GritLM-7B","K16","16.26","25.71","41.70","10.41","17.03","32.78","10.01","15.76","30.46"],["SPECTER2-Proximity","K1","10.50","18.92","34.91","6.44","12.39","27.57","6.07","11.37","25.11"],["SPECTER2-Proximity","K16","15.11","22.82","37.49","9.76","15.26","28.92","9.34","14.08","26.86"],["SciNCL","K1","9.24","18.37","35.03","5.47","12.00","27.38","5.14","10.98","25.15"],["SciNCL","K16","14.42","20.97","36.53","9.45","13.83","27.98","9.02","12.95","25.82"],["LateOn","Title max","6.84","12.27","22.53","4.04","7.99","17.42","3.81","7.27","15.67"],["Personalized PageRank","Citations","21.48","38.04","57.67","9.82","22.53","47.98","9.30","18.53","39.94"],["Co-citation","Citations","8.08","18.32","23.42","1.32","6.04","10.53","0.62","2.91","5.38"],["Bibliographic coupling","Citations","12.18","23.90","37.13","5.86","14.93","27.74","5.07","12.97","24.71"],["Adamic–Adar","Citations","15.65","30.38","46.00","6.55","17.93","34.98","5.56","14.84","29.33"],["SPECTER2-Proximity","MaxSim","15.12","22.73","37.39","9.76","15.17","28.86","9.32","14.00","26.79"],["Qwen3-Embedding-8B","MaxSim","16.08","26.15","43.22","10.18","17.36","34.34","9.60","15.87","31.42"],["Linear-Proximity","K16","13.66","20.68","37.05","9.18","14.19","29.09","8.77","13.13","26.61"],["Linear-Proximity + neighbours","K16","13.47","21.85","39.19","8.86","14.79","31.00","8.47","13.63","28.31"],["Linear-Proximity (control)","K16","13.69","20.69","37.03","9.16","14.21","29.06","8.74","13.17","26.53"],["SPECTER2-Proximity (fine-tuned)","MaxSim","13.77","20.49","36.33","9.34","14.43","29.21","8.98","13.40","27.34"],["Qwen3-Embedding-8B (LoRA)","MaxSim","15.71","25.89","44.86","10.72","19.06","38.20","10.25","17.81","35.88"]]},"aut":{"tiers":["All","Next","New","Isolated"],"n":["1,633","1,330","904","665"],"rows":[["Popularity","—","0.06","0.18","0.43","0.08","0.23","0.53","0.11","0.33","0.44","0.15","0.30","0.45"],["BM25","Compact","23.76","40.91","61.11","23.38","39.62","59.77","12.94","25.44","43.25","12.18","22.26","38.20"],["BM25","Uncapped","30.68","48.44","66.32","29.85","46.99","65.19","17.48","29.31","47.90","16.09","26.92","43.31"],["SPLADE","Compact","21.49","36.86","55.36","20.15","35.56","53.83","11.28","23.23","38.38","10.68","21.35","34.74"],["Qwen3-Embedding-8B","Compact","24.74","47.40","71.10","24.06","46.62","70.53","13.72","29.87","56.42","12.78","26.77","52.78"],["Qwen3-Embedding-8B","K16","37.29","56.15","73.67","36.09","55.19","73.38","18.92","33.52","56.31","16.99","30.53","53.38"],["GritLM-7B","K1","28.84","49.79","71.28","27.44","48.87","70.75","14.82","31.08","54.65","13.83","28.57","51.58"],["GritLM-7B","K16","39.99","57.56","74.53","38.27","57.14","73.83","20.80","34.62","56.42","18.80","31.28","52.93"],["SPECTER2-Proximity","K1","17.02","35.33","59.46","16.84","34.06","58.80","8.85","19.91","44.14","8.27","18.65","40.30"],["SPECTER2-Proximity","K16","34.23","51.62","71.10","33.31","50.00","70.00","18.14","29.87","52.43","16.54","28.12","46.92"],["SciNCL","K1","15.43","35.33","61.79","14.44","33.91","60.68","6.31","19.69","46.13","6.77","18.95","42.86"],["SciNCL","K16","28.97","46.05","66.99","28.27","45.11","66.47","15.60","25.77","47.79","14.59","23.76","44.51"],["LateOn","Title max","8.45","16.35","30.80","8.12","16.17","30.53","4.87","10.07","23.12","4.81","10.08","22.71"],["Personalized PageRank","Citations","23.88","34.23","44.83","24.59","34.51","45.41","11.62","18.03","32.30","10.53","15.79","28.12"],["Co-citation","Citations","6.55","18.19","30.99","6.47","18.12","31.35","1.88","6.86","15.27","1.05","4.51","10.23"],["Bibliographic coupling","Citations","12.25","26.45","37.66","12.11","26.77","37.74","4.31","15.60","25.77","3.31","13.38","22.41"],["Adamic–Adar","Citations","12.31","28.72","41.89","12.41","28.95","42.18","3.65","15.93","29.09","3.01","13.53","25.11"],["SPECTER2-Proximity","MaxSim","40.85","55.48","73.06","40.68","54.21","72.33","21.68","31.53","52.88","19.85","28.72","48.27"],["Qwen3-Embedding-8B","MaxSim","43.29","58.79","74.89","42.48","57.89","74.06","22.35","34.51","54.98","19.85","31.43","51.88"],["Linear-Proximity","K16","25.66","42.68","65.95","25.41","41.95","66.09","14.82","24.23","49.00","13.83","22.71","45.56"],["Linear-Proximity + neighbours","K16","24.68","41.40","64.67","24.14","40.30","65.19","13.16","24.56","48.23","12.78","23.46","43.91"],["Linear-Proximity (control)","K16","25.78","42.87","65.77","25.26","41.88","65.94","14.60","24.12","48.56","13.53","22.56","45.11"],["SPECTER2-Proximity (fine-tuned)","MaxSim","39.50","52.24","68.46","38.65","51.13","68.35","20.13","29.65","49.00","18.35","27.52","45.41"],["Qwen3-Embedding-8B (LoRA)","MaxSim","42.38","57.81","74.71","42.11","57.59","75.41","23.01","36.17","58.41","20.90","34.59","55.04"]]},"labels":{"—":"no earlier papers","Compact":"short text query","Uncapped":"text query, no length cap","K1":"earlier papers averaged","K16":"16 clusters of earlier papers","MaxSim":"best match to any earlier paper","Title max":"matched title by title","Citations":"citation graph"}}</script>
+<!-- results-data:end -->
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <p>Rohan Pandey, Sunjae Kwon, and Hong Yu · University of Massachusetts Amherst, VA Bedford Health Care, and University of Massachusetts Lowell · <a href="mailto:rohanpandey@umass.edu">rohanpandey@umass.edu</a></p>
+    <p class="mono">arXiv v3 · 24 Nov 2026</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // 1. Hero 2-Lever Interactive Task Stage
+  var stage = document.getElementById('task');
+  var taskCtls = document.getElementById('task-ctls');
+  var btnRev = document.getElementById('btn-reveal');
+  var btnNew = document.getElementById('btn-new');
+  var futRefs = document.getElementById('future-refs');
+  var taskStatus = document.getElementById('task-status');
+  var isRev = false, isNew = false;
+  taskCtls.hidden = false;
+
+  function renderTask() {
+    stage.classList.toggle('revealed', isRev);
+    stage.classList.toggle('only-new', isRev && isNew);
+    btnRev.setAttribute('aria-pressed', isRev);
+    btnNew.disabled = !isRev;
+    btnNew.setAttribute('aria-pressed', isNew);
+    futRefs.setAttribute('aria-hidden', !isRev);
+    if (!isRev) {
+      taskStatus.innerHTML = '<strong>Locked at cutoff:</strong> Ranked from past papers alone. Reveal the next paper’s references to score the list without reordering.';
+    } else if (!isNew) {
+      taskStatus.innerHTML = '<strong>All references:</strong> The next paper cites A, C, and E (ranks 1, 3, 5) plus X and Y (missed). Now exclude papers the researcher had already cited.';
+    } else {
+      taskStatus.innerHTML = '<strong>First-time citations (primary score):</strong> Paper A was already cited in an earlier paper and is excluded; only newly cited papers C and E count.';
+    }
+  }
+  btnRev.addEventListener('click', function () { isRev = !isRev; if (!isRev) isNew = false; renderTask(); });
+  btnNew.addEventListener('click', function () { isNew = !isNew; renderTask(); });
+
+  // 2. Author Survey 150-Square Reading-Depth Waffle (Tables 9 & 17)
+  var kSeg = document.getElementById('k-seg');
+  var waffle = document.getElementById('waffle');
+  var targets = [5, 37, 132];
+  var wCells = [];
+  for (var i = 1; i <= 150; i++) {
+    var cell = document.createElement('div');
+    cell.className = 'wcell' + (targets.indexOf(i) >= 0 ? ' target' : '');
+    waffle.appendChild(cell);
+    wCells.push(cell);
+  }
+  var K_INFO = {
+    10: {pct: '34.2%', copy: 'of <strong>1,633 surveyed papers</strong> have an author-named inspiration in the <strong>first 10 results</strong>.'},
+    100: {pct: '51.6%', copy: 'of <strong>1,633 surveyed papers</strong> have an author-named inspiration in the <strong>first 100 results</strong>. Example descriptions are generalized for privacy.'},
+    132: {pct: '51.6%+', copy: 'At <strong>rank 132</strong>, all three example cases are reached—including the materials-science self-assembly work.'},
+    1000: {pct: '71.1%', copy: 'of <strong>1,633 surveyed papers</strong> have an author-named inspiration in the <strong>first 1,000 results</strong>.'}
+  };
+  function renderWaffle(k) {
+    var cap = Math.min(k, 150);
+    wCells.forEach(function (el, idx) {
+      var r = idx + 1;
+      el.classList.toggle('in-k', r <= cap);
+      el.classList.toggle('found', targets.indexOf(r) >= 0 && r <= k);
+    });
+    var reached = targets.filter(function (r) { return r <= k; }).length;
+    document.getElementById('w-pct').textContent = K_INFO[k].pct;
+    document.getElementById('w-copy').innerHTML = K_INFO[k].copy;
+    document.getElementById('w-label').textContent = reached + ' of 3 example cases reached';
+    var kTxt = k === 1000 ? 'top 1,000' : 'top ' + k;
+    document.querySelectorAll('#case-list .case-row').forEach(function (row) {
+      var ok = +row.dataset.r <= k;
+      row.classList.toggle('hit', ok);
+      row.classList.toggle('miss', !ok);
+      row.querySelector('.cstate').textContent = ok ? 'in ' + kTxt : 'outside ' + kTxt;
+    });
+  }
+  kSeg.hidden = false;
+  renderWaffle(100);
+  kSeg.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    kSeg.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    renderWaffle(+b.dataset.k);
+  });
+
+  // 3. Hindsight 3-Panel Small Multiples Switcher (Table 23)
+  var HS = {
+    spec: {bib: [32.3, 53.6, 65.4], aut: [29.7, 36.9, 47.0], ctx: [15.3, 24.9, 35.4]},
+    grit: {bib: [35.5, 62.2, 75.1], aut: [35.7, 43.4, 55.0], ctx: [17.0, 31.3, 45.5]},
+    bm25: {bib: [29.7, 40.2, 77.4], aut: [27.0, 37.1, 68.4], ctx: [12.4, 17.0, 41.9]}
+  };
+  var hsRet = document.getElementById('hs-ret');
+  hsRet.hidden = false;
+  hsRet.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    hsRet.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    var d = HS[b.dataset.r];
+    ['bib', 'aut', 'ctx'].forEach(function (k) {
+      d[k].forEach(function (v, idx) {
+        document.querySelector('[data-hv="' + k + '-' + idx + '"]').textContent = v.toFixed(1) + '%';
+        document.querySelector('[data-hb="' + k + '-' + idx + '"]').style.setProperty('--v', v);
+      });
+    });
+  });
+
+  // 4. Compact-Default 24-Retriever Family Explorer (Tables 11, 14, 17)
+  var dataNode = document.getElementById('results-data');
+  if (dataNode) {
+    var X = JSON.parse(dataNode.textContent);
+    var INPUT = X.labels;
+    var GROUPS = [
+      [0, 'Popularity, keyword & sparse'],
+      [4, 'Text & scientific embeddings'],
+      [13, 'Citation network'],
+      [17, 'Pre-trained counterparts'],
+      [19, 'Trained on MUSES']
+    ];
+    var EV_NAME = {bib: 'Bibliography', ctx: 'In-text mentions', aut: 'Author reports'};
+    var TIER_NAME = {All: 'All named targets', Next: 'All citations', New: 'First-time targets', Isolated: 'New to coauthors'};
+    var KS = ['10', '100', '1,000'];
+    var st = {ev: 'aut', tier: 'New', k: 1, ord: 'val', expanded: false};
+    var card = document.getElementById('xp');
+    var ctl = document.getElementById('xp-ctl');
+    var tbody = document.getElementById('xp-rows');
+    var moreBtn = document.getElementById('xp-more');
+
+    function famFor(i) {
+      if (i === 0) return 'pop';
+      if (i <= 3) return 'lex';
+      if (i >= 13 && i <= 16) return 'graph';
+      if (i >= 19) return 'sup';
+      return 'dense';
+    }
+    function axisFor(maxVal) {
+      if (maxVal <= 20) return {max: 20, ticks: [0, 5, 10, 15, 20]};
+      if (maxVal <= 25) return {max: 25, ticks: [0, 5, 10, 15, 20, 25]};
+      if (maxVal <= 40) return {max: 40, ticks: [0, 10, 20, 30, 40]};
+      if (maxVal <= 60) return {max: 60, ticks: [0, 15, 30, 45, 60]};
+      if (maxVal <= 80) return {max: 80, ticks: [0, 20, 40, 60, 80]};
+      return {max: 100, ticks: [0, 25, 50, 75, 100]};
+    }
+    function esc(t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+
+    function drawExplorer() {
+      var d = X[st.ev];
+      if (d.tiers.indexOf(st.tier) < 0) st.tier = 'New';
+      var tIdx = d.tiers.indexOf(st.tier);
+      var col = 2 + tIdx * 3 + st.k;
+      var rows = d.rows.map(function (r, idx) {
+        return {i: idx, name: r[0], inp: r[1], s: r[col], v: parseFloat(r[col]), fam: famFor(idx)};
+      });
+      var sorted = rows.slice().sort(function (a, b) { return b.v - a.v; });
+      var ax = axisFor(sorted[0].v);
+      var isCompactMode = !st.expanded && st.ord === 'val';
+      card.classList.toggle('compact', isCompactMode);
+      var list = st.ord === 'val' ? sorted : rows;
+      var h = '';
+      list.forEach(function (r, rankIdx) {
+        if (st.ord === 'paper') {
+          GROUPS.forEach(function (g) {
+            if (g[0] === r.i) h += '<tr class="xp-grp"><th colspan="2" scope="colgroup">' + g[1] + '</th></tr>';
+          });
+        }
+        var isRef = r.name === 'SPECTER2-Proximity' && r.inp === 'K16';
+        var keepCompact = rankIdx < 8 || r.i === 0 || isRef;
+        var pct = Math.min(100, r.v / ax.max * 100).toFixed(1);
+        var note = INPUT[r.inp] + (isRef ? ' · ref.' : '');
+        h += '<tr class="xp-row fam-' + r.fam + (isRef ? ' is-ref' : '') + (keepCompact ? '' : ' xp-extra') + '"><th scope="row">' +
+             '<span class="xp-name"><i class="fam-dot" aria-hidden="true"></i><span>' + esc(r.name) +
+             '<small>' + esc(note) + '</small></span></span></th>' +
+             '<td><div class="xp-bar-cell"><div class="xp-track"><i class="xp-bar" style="--pct:' + pct + '"></i></div>' +
+             '<b class="num">' + r.s + '%</b></div></td></tr>';
+      });
+      tbody.innerHTML = h;
+      var lastIdx = ax.ticks.length - 1;
+      document.getElementById('xp-grid').innerHTML = ax.ticks.map(function (_, idx) {
+        return '<i style="--p:' + (idx / lastIdx * 100).toFixed(2) + '%"></i>';
+      }).join('');
+      document.getElementById('xp-ticks').innerHTML = ax.ticks.map(function (t, idx) {
+        return '<span style="--p:' + (idx / lastIdx * 100).toFixed(2) + '%">' + t + '%</span>';
+      }).join('');
+      document.getElementById('xp-title').textContent = 'Papers with a target in the first ' + KS[st.k] + ' results';
+      document.getElementById('xp-sub').textContent =
+        EV_NAME[st.ev] + ' · ' + TIER_NAME[st.tier] + ' · ' + d.n[tIdx] + ' papers · Scale 0–' + ax.max + '%';
+      var pop = d.rows[0][col];
+      document.getElementById('xp-read').innerHTML =
+        '<strong>Highest:</strong> ' + esc(sorted[0].name) + ' (' + sorted[0].s + '%) · <strong>Popularity:</strong> ' + pop + '%.';
+      moreBtn.hidden = st.ord === 'paper';
+      moreBtn.setAttribute('aria-expanded', st.expanded);
+      moreBtn.textContent = st.expanded ? 'Show top 8 + baseline' : 'Show all 24 systems';
+      ctl.querySelectorAll('.seg').forEach(function (g) {
+        g.querySelectorAll('button').forEach(function (b) {
+          if (g.dataset.g === 'tier' && b.dataset.v === 'All') b.hidden = st.ev !== 'aut';
+          b.setAttribute('aria-pressed', String(st[g.dataset.g]) === b.dataset.v);
+        });
+      });
+    }
+    ctl.hidden = false;
+    ctl.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      var g = b.parentNode.dataset.g;
+      st[g] = g === 'k' ? +b.dataset.v : b.dataset.v;
+      if (g === 'ord' && st.ord === 'paper') st.expanded = true;
+      drawExplorer();
+    });
+    moreBtn.addEventListener('click', function () {
+      st.expanded = !st.expanded;
+      drawExplorer();
+    });
+    drawExplorer();
+  }
+
+  // 5. Copy BibTeX with fallback
+  var copyBtn = document.getElementById('copy-bib');
+  var copyMsg = document.getElementById('copy-msg');
+  var bibPre = document.getElementById('bibtex');
+  copyBtn.hidden = false;
+  copyBtn.addEventListener('click', function () {
+    var ok = function () {
+      copyMsg.textContent = 'BibTeX copied.';
+      setTimeout(function () { copyMsg.textContent = ''; }, 2600);
+    };
+    var fallback = function () {
+      var r = document.createRange(); r.selectNodeContents(bibPre);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      copyMsg.textContent = 'Selected. Press Cmd/Ctrl + C to copy.';
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(bibPre.textContent).then(ok, fallback);
+    else fallback();
+  });
+})();
+</script>
+</body>
+</html>

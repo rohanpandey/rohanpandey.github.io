@@ -1,0 +1,41 @@
+# MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper
+
+> Search engines only help once you know what to ask. MUSES is an AI for Science and Knowledge Discovery for Science benchmark for query-free, profile-based scientific literature discovery, research ideation, and prospective literature retrieval—measuring how well systems can surface the papers that will shape a researcher's next study using only their past publications.
+
+- **Authors:** Rohan Pandey (UMass Amherst, VA Bedford Health Care), Sunjae Kwon (UMass Amherst, VA Bedford Health Care), Hong Yu (UMass Amherst, VA Bedford Health Care, UMass Lowell)
+- **Canonical paper (arXiv v3, 24 November 2026):** *MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper* — https://arxiv.org/abs/2609.00313 (PDF: https://arxiv.org/pdf/2609.00313). *(Supersedes earlier preprint title "MUSES: A Benchmark for Prospective Intellectual-Roots Retrieval".)*
+- **Project homepage:** https://rohanpandey.github.io/muses/
+- **Availability status:** Code and data have **not yet been publicly released**.
+
+## Benchmark design (arXiv v3)
+
+- **Scale:** 1.04 million cases built from the Semantic Scholar Open Research Corpus (S2ORC), including 140,278 held-out test cases over a fixed pool of 2.33 million candidate papers (2.60 million candidates for the author survey).
+- **Task (query-free / profile-based recommendation):** Given only a researcher's earlier publications before a time cutoff, rank earlier candidate papers for their next paper. The next paper's title, abstract, text, coauthors, and references are withheld.
+- **Three evidence lenses:**
+  1. **Bibliography (140,278 test cases):** Eligible references in the next paper.
+  2. **In-text citation context (6,659 New-tier cases):** Passages where the next paper describes building on an earlier theory, method, or open problem.
+  3. **Author reports (1,633 evaluable cases / 2,295 replies across 57 journals):** Direct reports from corresponding authors naming earlier works that inspired their central hypothesis or method. Across 313 complete-reference surveyed papers, 89 of 839 (10.6%) author-named works were never cited in the bibliography; among cited author-endorsed works with citing text, only 124 of 1,640 (7.6%) were flagged as generative in the paper's prose.
+- **Target familiarity filters:** All citations (`Next`), first-time citations not previously cited by the researcher (`New`, primary metric), and citations also new to recent coauthors (`Isolated`).
+
+## Headline findings across 24 evaluated systems (arXiv v3)
+
+- **Beats popularity across every family:** On first-time citations (`CiteNew`, N = 134,314), history-based retrievers place a newly cited work in the top 100 for 29.6–37.2% of cases, versus 5.2% for popularity.
+- **Signal is personal, not just topical:** Swapping a researcher's past publications for three topically matched peers while holding cutoff, candidates, and targets fixed drops ranking quality (nDCG@1000) by 6.4x on first-time citations (0.0993 vs. 0.0155, N = 130,171) and 7.5x on all citations.
+- **Author-survey reach:** Using past publications alone, the reference retriever (SPECTER2-Proximity) places an author-named inspiration in the top 100 for 51.6% of all 1,633 surveyed cases (seven of 24 systems exceed 50%), dropping to 29.9% (N = 904) when excluding works the researcher had previously cited.
+- **Top systems differ by evidence source (first-time / New tier, Hit@100):**
+  - Bibliography (N = 134,314): GritLM-7B (37.41%), Personalized PageRank (37.18%), Qwen3-Embedding-8B LoRA (36.42%), vs. Popularity (5.21%).
+  - In-text citation context (N = 6,659): Personalized PageRank (22.53%), Qwen3-Embedding-8B LoRA (19.06%), GritLM-7B (18.04%), vs. Popularity (2.30%).
+  - Author reports (N = 904): Qwen3-Embedding-8B LoRA (36.17%), GritLM-7B (34.62%), Qwen3-Embedding-8B (34.51%), vs. Popularity (0.33%).
+- **Hard discovery ceiling:** Even pooling the top-100 lists from all 24 evaluated configurations leaves 36.5% (bibliography), 40.6% (author reports), and 58.1% (citation context) of first-time cases unfound. Single rankings surface entry points (32.28% Hit@100) rather than full reading lists (9.45% macro Recall@100).
+- **Hindsight project clues:** Adding the finished paper's title in hindsight adds 7–21 percentage points to New-tier Hit@100, and adding its abstract adds another 10–12 points (e.g., SPECTER2 rises from 32.3% to 53.6% to 65.4% on bibliography, 29.7% to 36.9% to 47.0% on author reports, and 15.3% to 24.9% to 35.4% on citation context).
+- **Scope & limits:** MUSES is a retrospective benchmark; whether prospective working titles or early-stage recommendations improve real scientific discovery requires a live user study.
+
+## How MUSES compares to other scientific literature benchmarks
+
+Unlike query-based or draft-based benchmarks (SciDocs, RELISH, LitSearch, CiteRAG, ResearchBench, AstaBench PaperFindingBench / LitQA2), MUSES requires **no search query, abstract, or draft**—only a researcher's dated publication history—and combines a 2.33M candidate pool with strict prior-citation filtering and direct author-reported inspirations. Unlike arXiv-AI-only scientific forecasting suites such as PreScience (prior work selection across ~98K AI papers), MUSES spans all scientific disciplines via S2ORC (1.04M cases, 2.33M candidates) and pairs large-scale bibliographies with human-grounded citation contexts and 1,633 author-reported inspirations across 57 journals.
+
+## Links
+
+- Project homepage: https://rohanpandey.github.io/muses/
+- Paper abstract (arXiv): https://arxiv.org/abs/2609.00313
+- Paper PDF (arXiv): https://arxiv.org/pdf/2609.00313
