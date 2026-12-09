@@ -50,9 +50,9 @@ social:
     - https://github.com/rohanpandey
     - https://www.linkedin.com/in/therohanpandey/
 
-# Paste the code from Google Search Console here to verify the site:
-# webmaster_verifications:
-#   google: XXXXXXXXXXXX
+# Google Search Console verification
+webmaster_verifications:
+  google: Q6khOSxhA8twbvt5R0LbSD-4sXV_LBI1hWLMTQucmFA
 
 defaults:
   # Old redirect page; keep it out of the sitemap
