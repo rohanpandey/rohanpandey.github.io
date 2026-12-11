@@ -264,17 +264,11 @@ button:not(:disabled):active{transform:scale(0.96)}
 .lever:disabled{opacity:0.45;cursor:not-allowed}
 @media (hover:hover){.lever:not(:disabled):not([aria-pressed="true"]):hover{border-color:var(--ink-2);background:var(--surface)}}
 
-.stage-body{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.15fr) 1px minmax(0,1.15fr);padding-block:0.62rem 0.28rem}
-.pane{padding:0.32rem 0.9rem;min-width:0}
+.stage-body{display:grid;grid-template-columns:minmax(0,0.95fr) minmax(0,1.15fr) 1px minmax(0,1.05fr);padding-block:0.62rem 0.28rem}
+.pane{padding:0.32rem 0.85rem;min-width:0}
 .pane-kicker{font-size:0.71rem;letter-spacing:0.055em;text-transform:uppercase;color:var(--ink-2);margin-bottom:0.12rem}
-.pane-head{font-size:0.89rem;font-weight:650;color:var(--ink);margin-bottom:0.58rem}
-.doc-row{display:flex;gap:0.35rem;margin-bottom:0.75rem}
-.doc-ico{width:1.95rem;height:2.55rem;border-radius:4px;background:var(--surface);border:1px solid var(--rule);position:relative;flex-shrink:0}
-.doc-ico::before,.doc-ico::after{content:"";position:absolute;inset-inline:5px;height:2px;background:var(--ink-3);opacity:0.45}
-.doc-ico::before{top:7px}.doc-ico::after{top:13px;inset-inline-end:8px}
-.doc-ico.prior-src{border-color:var(--bib);background:var(--bib-soft)}
-.pane-copy{font-size:0.83rem;line-height:1.5;color:var(--ink-2);text-wrap:pretty}
-.pane-copy + .pane-copy{margin-top:0.45rem}
+.pane-head{font-size:0.89rem;font-weight:650;color:var(--ink);margin-bottom:0.5rem}
+.pane-copy{font-size:0.8rem;line-height:1.45;color:var(--ink-2);text-wrap:pretty;margin-bottom:0.55rem}
 .pane-copy strong{color:var(--ink);font-weight:600}
 
 .cut-rule{position:relative;border-inline-start:2px dashed var(--rule-strong)}
@@ -283,33 +277,32 @@ button:not(:disabled):active{transform:scale(0.96)}
   background:var(--surface-raised);padding:0.12rem 0.58rem;
   font-size:0.7rem;font-weight:650;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink);white-space:nowrap;
 }
-.plist{display:grid;gap:0.3rem}
+.plist{display:grid;gap:0.34rem}
 .pitem{
-  display:flex;align-items:center;gap:0.6rem;padding:0.38rem 0.68rem;border-radius:6px;
-  border:1px solid var(--rule);background:var(--bg);font-size:0.84rem;font-weight:500;
-  transition-property:background-color,border-color,opacity;transition-duration:200ms;transition-timing-function:cubic-bezier(0.2,0,0,1);
+  display:flex;flex-direction:column;gap:0.14rem;padding:0.42rem 0.64rem;border-radius:6px;
+  border:1px solid var(--rule);background:var(--bg);font-size:0.81rem;line-height:1.32;
+  transition-property:background-color,border-color,opacity;transition-duration:180ms;transition-timing-function:cubic-bezier(0.2,0,0,1);
 }
-.prank{font-size:0.75rem;color:var(--ink-2);width:1.1rem;text-align:end;flex-shrink:0}
+.pitem-top{display:flex;align-items:baseline;justify-content:space-between;gap:0.45rem}
+.pitem-top b{font-weight:600;color:var(--ink)}
+.prank{font-size:0.72rem;color:var(--ink-2);font-weight:650;margin-inline-end:0.3rem}
+.pyear{font-size:0.71rem;color:var(--ink-3);flex-shrink:0}
+.pmeta{font-size:0.73rem;color:var(--ink-2)}
 .pbadge{
-  margin-inline-start:auto;font-size:0.71rem;font-weight:600;padding:0.1rem 0.42rem;
-  border-radius:4px;opacity:0;white-space:nowrap;transition:opacity 180ms ease-out;
+  align-self:flex-start;margin-top:0.16rem;font-size:0.69rem;font-weight:650;padding:0.08rem 0.42rem;
+  border-radius:4px;white-space:nowrap;background:var(--surface);color:var(--ink-2);
 }
-.future-box{position:relative}
-.stage .future-list .pitem{background:var(--surface);border-color:transparent;color:transparent;user-select:none}
-.stage .future-list .pitem .prank{color:transparent}
-.veil{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;transition:opacity 180ms ease-out}
-.veil span{
-  background:var(--surface-raised);border:1px solid var(--rule);border-radius:99px;
-  padding:0.28rem 0.74rem;font-size:0.77rem;font-weight:600;color:var(--ink-2);box-shadow:0 2px 8px oklch(0 0 0 / 0.06);
-}
-.stage.revealed .veil{opacity:0}
-.stage.revealed .future-list .pitem{background:var(--bg);border-color:var(--rule);color:var(--ink);user-select:auto}
-.stage.revealed .pitem.hit{background:var(--found-soft);border-color:var(--found)}
-.stage.revealed .pitem.hit .pbadge{opacity:1;background:var(--found);color:var(--ink)}
-.stage.revealed .pitem.miss{border-style:dashed}
-.stage.revealed .pitem.miss .pbadge{opacity:1;background:var(--surface);color:var(--ink-2)}
-.stage.revealed.only-new .pitem.prior{background:var(--surface);border-color:var(--rule);opacity:0.46}
-.stage.revealed.only-new .pitem.prior .pbadge{background:var(--rule);color:var(--ink-2);text-decoration:line-through}
+.pitem.hit{background:var(--found-soft);border-color:var(--found)}
+.pitem.hit .pbadge{background:var(--found);color:var(--ink)}
+.pitem.aut-hit{background:oklch(0.96 0.022 352);border-color:color-mix(in oklab,var(--aut) 34%,transparent)}
+.pitem.aut-hit .pbadge{background:oklch(0.92 0.04 352);color:var(--aut)}
+.pitem.next-box{background:var(--surface);border-style:dashed}
+.p-ellipsis{text-align:center;font-size:0.72rem;color:var(--ink-3);letter-spacing:0.12em;padding:0.06rem 0}
+.stage.only-new .pitem.prior{background:var(--surface);border-color:var(--rule);opacity:0.48}
+.stage.only-new .pitem.prior .pitem-top b{text-decoration:line-through}
+.stage.only-new .pitem.prior .pbadge{background:var(--rule);color:var(--ink-2)}
+.stage:not(.only-new) .pitem.prior{background:var(--found-soft);border-color:var(--found)}
+.stage:not(.only-new) .pitem.prior .pbadge{background:var(--found);color:var(--ink)}
 
 .stage-foot{
   margin-top:0.35rem;padding:0.54rem 0.8rem;border-radius:6px;background:var(--surface);
@@ -380,12 +373,34 @@ section.band + section.band{border-top:1px solid var(--rule)}
 .lens p{font-size:0.86rem;line-height:1.5;color:var(--ink-2);text-wrap:pretty}
 .lens .lens-n{margin-top:auto;padding-top:0.55rem;font-size:0.79rem;font-weight:650;color:var(--ink)}
 
+.cite-contrast{
+  margin-top:1.15rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.95rem;
+}
+@media (max-width:740px){.cite-contrast{grid-template-columns:minmax(0,1fr)}}
+.cite-ex{padding:0.9rem 1.05rem;border-radius:10px;background:var(--surface-raised);border:1px solid var(--rule);border-inline-start:3px solid var(--rule-strong)}
+.cite-ex.is-build{border-inline-start-color:var(--ctx)}
+.cite-ex .ce-k{font-size:0.7rem;font-weight:650;letter-spacing:0.05em;text-transform:uppercase;color:var(--ink-2)}
+.cite-ex.is-build .ce-k{color:var(--ctx)}
+.cite-ex blockquote{margin:0.35rem 0 0;font-family:var(--serif);font-size:0.97rem;line-height:1.45;color:var(--ink)}
+.cite-ex p{margin-top:0.32rem;font-size:0.79rem;color:var(--ink-2)}
+
 .blindspot{
   margin-top:1.35rem;padding:1.05rem 1.2rem;border-radius:10px;
   background:var(--surface);border:1px solid var(--rule);
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 2.25rem;
 }
-@media (max-width:740px){.blindspot{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:740px){.cite-contrast{
+  margin-top:1.15rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.95rem;
+}
+@media (max-width:740px){.cite-contrast{grid-template-columns:minmax(0,1fr)}}
+.cite-ex{padding:0.9rem 1.05rem;border-radius:10px;background:var(--surface-raised);border:1px solid var(--rule);border-inline-start:3px solid var(--rule-strong)}
+.cite-ex.is-build{border-inline-start-color:var(--ctx)}
+.cite-ex .ce-k{font-size:0.7rem;font-weight:650;letter-spacing:0.05em;text-transform:uppercase;color:var(--ink-2)}
+.cite-ex.is-build .ce-k{color:var(--ctx)}
+.cite-ex blockquote{margin:0.35rem 0 0;font-family:var(--serif);font-size:0.97rem;line-height:1.45;color:var(--ink)}
+.cite-ex p{margin-top:0.32rem;font-size:0.79rem;color:var(--ink-2)}
+
+.blindspot{grid-template-columns:minmax(0,1fr)}}
 .bs-head{display:flex;align-items:baseline;justify-content:space-between;gap:0.75rem}
 .bs-val{font-family:var(--serif);font-size:1.75rem;font-weight:500;line-height:1;color:var(--aut)}
 .bs-lbl{font-size:0.86rem;font-weight:650;color:var(--ink)}
@@ -666,7 +681,7 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
   <div class="hero-grid">
     <div>
       <h1>Retrieving the Literature That Shapes a Researcher’s Next Paper</h1>
-      <p class="hero-lede">Search engines only help once you know what to ask. Before a new project even has a question, all a discovery tool has is a scientist’s past publications. <strong>MUSES benchmarks how well systems can surface the papers that will shape a researcher’s next study—before it begins.</strong></p>
+      <p class="hero-lede">Search engines only help once you know what to ask. Before a new study has a title or search query, all a tool can see is what the scientist has already published. In <strong>MUSES</strong>, we feed a system <em>only</em> a researcher’s past papers (titles, abstracts, and references before a cutoff) to rank <strong>2.33 million older papers</strong>—then check whether the works that shaped their next paper appear near the top, <strong>excluding anything they had already cited.</strong></p>
     </div>
     <div class="hero-meta">
       <p class="authors"><a href="https://rohanpandey.github.io/">Rohan Pandey</a><sup>1,2</sup>, <a href="https://soon91jae.github.io/">Sunjae Kwon</a><sup>1,2</sup>, <a href="https://www.cics.umass.edu/about/directory/hong-yu/">Hong Yu</a><sup>1,2,3</sup></p>
@@ -680,59 +695,51 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
     </div>
   </div>
 
-  <!-- Breakout Interactive Cutoff + Prior-Citation Lever -->
-  <figure class="stage" id="task" aria-labelledby="task-title">
+  <!-- Concrete Example Walkthrough (Legible Immediately on Load) -->
+  <figure class="stage only-new" id="task" aria-labelledby="task-title">
     <div class="stage-top">
-      <div class="stage-title"><strong id="task-title">How MUSES works</strong>Interactive walkthrough</div>
+      <div class="stage-title"><strong id="task-title">How MUSES works</strong>Illustrative walkthrough · anchored on the real rank-#132 survey case below</div>
       <div class="stage-ctls" id="task-ctls" hidden>
-        <button type="button" class="lever" id="btn-reveal" aria-pressed="false" aria-controls="future-refs">1. Reveal next paper’s references</button>
-        <button type="button" class="lever tier-lever" id="btn-new" aria-pressed="false" disabled>2. Exclude already-cited papers</button>
+        <button type="button" class="lever tier-lever" id="btn-new" aria-pressed="true">Exclude already-cited papers (primary score)</button>
       </div>
     </div>
     <div class="stage-body">
       <div class="pane">
-        <p class="pane-kicker mono">Input · Before the project</p>
-        <p class="pane-head">Past publications</p>
-        <div class="doc-row" aria-hidden="true">
-          <div class="doc-ico prior-src" title="Earlier paper that cited Paper A"></div>
-          <div class="doc-ico"></div>
-          <div class="doc-ico"></div>
-          <div class="doc-ico"></div>
-        </div>
-        <p class="pane-copy"><strong>Given:</strong> the researcher’s earlier papers and <strong>2.33M</strong> earlier candidate papers.</p>
-        <p class="pane-copy"><strong>Withheld:</strong> the next paper’s title, text, coauthors, and references.</p>
+        <p class="pane-kicker mono">Input · Before project starts</p>
+        <p class="pane-head">Researcher’s past papers</p>
+        <p class="pane-copy">Only <strong>titles, abstracts, and prior citations</strong> before the cutoff are given to the system.</p>
+        <ol class="plist">
+          <li class="pitem"><div class="pitem-top"><b>Directed colloidal assembly</b><span class="pyear mono">earlier</span></div><div class="pmeta">Already cites: Nanoparticle packing review</div></li>
+          <li class="pitem"><div class="pitem-top"><b>3D polymer scaffolds</b><span class="pyear mono">earlier</span></div><div class="pmeta">Title, abstract &amp; references</div></li>
+          <li class="pitem"><div class="pitem-top"><b>Surface-driven patterning</b><span class="pyear mono">earlier</span></div><div class="pmeta">Title, abstract &amp; references</div></li>
+        </ol>
       </div>
       <div class="pane">
-        <p class="pane-kicker mono">Locked at cutoff</p>
-        <p class="pane-head">Top-5 ranked list</p>
+        <p class="pane-kicker mono">Output · Locked at cutoff</p>
+        <p class="pane-head">Ranked list of 2.33M older papers</p>
         <ol class="plist">
-          <li class="pitem hit prior"><span class="prank num">1</span>Paper A<span class="pbadge">already cited</span></li>
-          <li class="pitem"><span class="prank num">2</span>Paper B</li>
-          <li class="pitem hit"><span class="prank num">3</span>Paper C<span class="pbadge">first-time hit</span></li>
-          <li class="pitem"><span class="prank num">4</span>Paper D</li>
-          <li class="pitem hit"><span class="prank num">5</span>Paper E<span class="pbadge">first-time hit</span></li>
+          <li class="pitem prior"><div class="pitem-top"><span><span class="prank mono num">#1</span><b>Nanoparticle packing review</b></span></div><span class="pbadge" id="prior-badge">excluded · already cited</span></li>
+          <li class="pitem"><div class="pitem-top"><span><span class="prank mono num">#2</span><b>Photonic bandgap crystals</b></span></div></li>
+          <li class="pitem hit"><div class="pitem-top"><span><span class="prank mono num">#3</span><b>Block-copolymer lattice geometry</b></span></div><span class="pbadge">first-time hit (top 100)</span></li>
+          <li class="p-ellipsis mono" aria-hidden="true">· · · ranks #4 – #131 · · ·</li>
+          <li class="pitem aut-hit"><div class="pitem-top"><span><span class="prank mono num">#132</span><b>Self-assembly pathway design</b></span></div><span class="pbadge">author-named · outside top 100</span></li>
         </ol>
       </div>
       <div class="cut-rule" aria-hidden="true"><span class="cut-pill mono">Cutoff</span></div>
       <div class="pane">
-        <p class="pane-kicker mono">Observed later</p>
-        <p class="pane-head">Next paper’s references</p>
-        <div class="future-box">
-          <div class="veil"><span>Withheld from system</span></div>
-          <ol class="plist future-list" id="future-refs" aria-hidden="true">
-            <li class="pitem hit prior"><span class="prank num">•</span>Paper A<span class="pbadge">rank 1</span></li>
-            <li class="pitem miss"><span class="prank num">•</span>Paper X<span class="pbadge">outside top 5</span></li>
-            <li class="pitem hit"><span class="prank num">•</span>Paper C<span class="pbadge">rank 3</span></li>
-            <li class="pitem miss"><span class="prank num">•</span>Paper Y<span class="pbadge">outside top 5</span></li>
-            <li class="pitem hit"><span class="prank num">•</span>Paper E<span class="pbadge">rank 5</span></li>
-          </ol>
-        </div>
+        <p class="pane-kicker mono">Observed later · Scoring only</p>
+        <p class="pane-head">Next paper (withheld from system)</p>
+        <ol class="plist">
+          <li class="pitem next-box"><div class="pitem-top"><b>Inverse design of hierarchical 3D architectures</b></div><div class="pmeta">Title, abstract, coauthors &amp; references hidden at cutoff</div></li>
+          <li class="pitem prior"><div class="pitem-top"><b>Nanoparticle packing review</b><span class="pyear mono num">rank #1</span></div><div class="pmeta" id="prior-note">Already cited earlier → excluded from primary score</div></li>
+          <li class="pitem hit"><div class="pitem-top"><b>Block-copolymer lattice geometry</b><span class="pyear mono num">rank #3</span></div><div class="pmeta">First-time citation → counts as a top-100 discovery</div></li>
+          <li class="pitem aut-hit"><div class="pitem-top"><b>Self-assembly pathway design</b><span class="pyear mono num">rank #132</span></div><div class="pmeta">Named by authors as key inspiration → missed at top 100</div></li>
+        </ol>
       </div>
     </div>
     <div class="stage-foot">
-      <span id="task-status" aria-live="polite"><strong>Locked at cutoff:</strong> Ranked from past papers alone. Reveal the next paper’s references to score the list without reordering.</span>
-      <noscript><span>Once locked, the next paper’s references (A, X, C, Y, E) are revealed for scoring; excluding already-cited works (like A) gives the primary first-time score.</span></noscript>
-      <span class="mono">Schematic</span>
+      <span id="task-status" aria-live="polite"><strong>Primary score (first-time only):</strong> Resurfacing an already-cited review (#1) does not count—only unfamiliar works like #3 count as discoveries, while #132 sits just outside the top 100.</span>
+      <span class="mono">Illustrative titles · #132 rank measured</span>
     </div>
   </figure>
 
@@ -759,20 +766,33 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
         <div class="lens-head mono"><span>Bibliography</span><span>At scale</span></div>
         <h3>Did the next paper cite it?</h3>
         <p>References in the researcher’s next paper. Broad coverage across science, but cannot tell why a work was cited.</p>
-        <p class="lens-n num">140,278 test cases</p>
+        <p class="lens-n num">140,278 test papers</p>
       </article>
       <article class="lens" style="--lens-c:var(--ctx)">
         <div class="lens-head mono"><span>In-text mentions</span><span>In prose</span></div>
         <h3>Does the text say it built on it?</h3>
         <p>Passages where the paper explicitly describes extending a cited theory, method, or motivating open problem.</p>
-        <p class="lens-n num">6,659 first-time cases</p>
+        <p class="lens-n num">6,659 first-time papers</p>
       </article>
       <article class="lens" style="--lens-c:var(--aut)">
         <div class="lens-head mono"><span>Author reports</span><span>57 journals</span></div>
         <h3>Did the authors name it?</h3>
         <p>Direct replies from corresponding authors naming works that inspired their central hypothesis or method.</p>
-        <p class="lens-n num">1,633 cases (2,295 replies)</p>
+        <p class="lens-n num">1,633 surveyed papers (2,295 replies)</p>
       </article>
+    </div>
+
+    <div class="cite-contrast" aria-label="Illustrative contrast between building-on citations and routine citations">
+      <div class="cite-ex is-build">
+        <span class="ce-k mono">Counted as in-text mention · Building on prior work</span>
+        <blockquote>“We adapt the self-assembly pathway formulation of [X] to design hierarchical 3D architectures directly from target geometry.”</blockquote>
+        <p>The paper explicitly explains how an earlier method or idea shaped the new study.</p>
+      </div>
+      <div class="cite-ex">
+        <span class="ce-k mono">Not counted · Routine tool or background</span>
+        <blockquote>“Simulations were run using standard finite-element software [Y], following conventions in [Z].”</blockquote>
+        <p>Appears in the bibliography, so citation-only benchmarks count it—even though it did not spark the study.</p>
+      </div>
     </div>
 
     <div class="blindspot" aria-label="Why citations and text alone miss author-named influences">
@@ -797,12 +817,12 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
   <div class="wrap">
     <div class="rule-kicker mono"><span>02 · What past work can surface</span></div>
     <h2 id="survey-title">Half of surveyed studies have a named inspiration in the top 100</h2>
-    <p class="prose">We asked corresponding authors which earlier works directly inspired their study’s core idea or method, collecting <strong>1,633 cases</strong>. From past publications alone, our baseline retriever (SPECTER2) places a named inspiration in the top 100 for <strong>52%</strong> of studies—counting all named works, including papers the author had cited before (seven of 24 systems top 50%). Switch the list size below to watch real genomics (<strong>#5</strong>) and behavioral (<strong>#37</strong>) inspirations appear—while a materials-science breakthrough (<strong>#132</strong>) sits just outside.</p>
+    <p class="prose">We asked corresponding authors which earlier works directly inspired their study’s core idea or method, collecting <strong>1,633 studies</strong>. Given only the researcher’s past publications, a standard scientific paper-matching system places a named inspiration in the top 100 for <strong>52%</strong> of studies—counting all named works, including papers the author had cited before (seven of 24 systems top 50%). Switch the list size below to watch real genomics (<strong>#5</strong>) and behavioral (<strong>#37</strong>) inspirations enter the list—while the materials-science breakthrough (<strong>#132</strong> from above) sits just outside.</p>
 
     <figure class="waffle-card" aria-label="Reading depth across surveyed cases and three real examples">
       <div class="wc-head">
         <strong>How far down the ranked list an inspiration appears</strong>
-        <span class="mono">SPECTER2 baseline · 2.60M candidate papers</span>
+        <span class="mono">Baseline paper-matching system (SPECTER2) · 2.60M candidate papers</span>
       </div>
       <div class="wc-layout">
         <div>
@@ -850,14 +870,14 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
       <div class="field-panel">
         <div class="leg-row">
           <span><i style="background:color-mix(in oklab,var(--aut) 36%,var(--bg))"></i>All named works (N = 1,633)</span>
-          <span><i style="background:var(--aut)"></i>First-time citations only (New, N = 904)</span>
+          <span><i style="background:var(--aut)"></i>First-time citations only (N = 904)</span>
         </div>
         <div class="frows">
-          <div><div class="frow-head"><strong>Life sciences</strong><span class="mono num">56.4% All · 35.2% New (n = 901)</span></div><div class="ftrack"><div class="fbar-all" style="--all:56.4"></div><div class="fbar-new" style="--new:35.2"></div></div></div>
-          <div><div class="frow-head"><strong>Health &amp; medicine</strong><span class="mono num">49.4% All · 22.0% New (n = 172)</span></div><div class="ftrack"><div class="fbar-all" style="--all:49.4"></div><div class="fbar-new" style="--new:22.0"></div></div></div>
-          <div><div class="frow-head"><strong>Physical sciences</strong><span class="mono num">46.9% All · 23.7% New (n = 337)</span></div><div class="ftrack"><div class="fbar-all" style="--all:46.9"></div><div class="fbar-new" style="--new:23.7"></div></div></div>
-          <div><div class="frow-head"><strong>Social sciences &amp; humanities</strong><span class="mono num">44.5% All · 30.8% New (n = 155)</span></div><div class="ftrack"><div class="fbar-all" style="--all:44.5"></div><div class="fbar-new" style="--new:30.8"></div></div></div>
-          <div><div class="frow-head"><strong>Computer science &amp; math</strong><span class="mono num">32.3% All · 15.9% New (n = 65)</span></div><div class="ftrack"><div class="fbar-all" style="--all:32.3"></div><div class="fbar-new" style="--new:15.9"></div></div></div>
+          <div><div class="frow-head"><strong>Life sciences</strong><span class="mono num">56.4% All · 35.2% First-time (n = 901)</span></div><div class="ftrack"><div class="fbar-all" style="--all:56.4"></div><div class="fbar-new" style="--new:35.2"></div></div></div>
+          <div><div class="frow-head"><strong>Health &amp; medicine</strong><span class="mono num">49.4% All · 22.0% First-time (n = 172)</span></div><div class="ftrack"><div class="fbar-all" style="--all:49.4"></div><div class="fbar-new" style="--new:22.0"></div></div></div>
+          <div><div class="frow-head"><strong>Physical sciences</strong><span class="mono num">46.9% All · 23.7% First-time (n = 337)</span></div><div class="ftrack"><div class="fbar-all" style="--all:46.9"></div><div class="fbar-new" style="--new:23.7"></div></div></div>
+          <div><div class="frow-head"><strong>Social sciences &amp; humanities</strong><span class="mono num">44.5% All · 30.8% First-time (n = 155)</span></div><div class="ftrack"><div class="fbar-all" style="--all:44.5"></div><div class="fbar-new" style="--new:30.8"></div></div></div>
+          <div><div class="frow-head"><strong>Computer science &amp; math</strong><span class="mono num">32.3% All · 15.9% First-time (n = 65)</span></div><div class="ftrack"><div class="fbar-all" style="--all:32.3"></div><div class="fbar-new" style="--new:15.9"></div></div></div>
         </div>
         <div class="ax-axis mono num"><span style="--p:0%">0%</span><span style="--p:14.29%">10%</span><span style="--p:28.57%">20%</span><span style="--p:42.86%">30%</span><span style="--p:57.14%">40%</span><span style="--p:71.43%">50%</span><span style="--p:85.71%">60%</span><span style="--p:100%">70%</span></div>
       </div>
@@ -872,7 +892,7 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
   <div class="wrap">
     <div class="rule-kicker mono"><span>03 · Why the signal is personal</span></div>
     <h2 id="f1-title">At scale, past work anticipates <span class="nw">first-time</span> citations—and beats peers in the same field</h2>
-    <p class="prose">Does that signal hold at scale once we exclude papers the researcher had already cited—and is it truly personal, or just broad topic matching? Across <strong>134,314 test papers</strong>, every major retrieval family places a first-time citation in the top 100 for <strong>29.6–37.2%</strong> of papers, versus <strong>5.2%</strong> for recommending popular works. When we swap each researcher’s publications for three peers working on similar topics—using the exact same candidate pool and target paper—ranking quality stays <strong>6.4× higher</strong> with the researcher’s own record.</p>
+    <p class="prose">Does that signal hold at scale once we exclude papers the researcher had already cited—and is it truly personal, or just broad topic matching? Across <strong>134,314 test papers</strong>, every major approach (citation networks, text matching, keyword search) places a first-time citation in the top 100 for <strong>29.6–37.2%</strong> of papers, versus <strong>5.2%</strong> for recommending popular works. When we replace each researcher’s past papers with those of three colleagues working in the exact same subfield—keeping the cutoff, candidate pool, and target paper identical—ranking performance stays <strong>6.4× higher</strong> with the researcher’s own record.</p>
 
     <div class="two-col">
       <div>
@@ -882,11 +902,11 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
           <div class="zgrid" aria-hidden="true"><i style="--p:0%"></i><i style="--p:20%"></i><i style="--p:40%"></i><i style="--p:60%"></i><i style="--p:80%"></i><i style="--p:100%"></i></div>
           <div class="zrows">
             <div class="zrow"><div class="zname">Personalized PageRank<small>citation network</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:37.18"></div></div><span class="zval num">37.2%</span></div></div>
-            <div class="zrow"><div class="zname">GritLM-7B<small>text embeddings</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:35.52"></div></div><span class="zval num">35.5%</span></div></div>
-            <div class="zrow"><div class="zname">Qwen3-Embedding-8B<small>text embeddings</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:32.51"></div></div><span class="zval num">32.5%</span></div></div>
-            <div class="zrow ref"><div class="zname">SPECTER2-Proximity<small>scientific embeddings (baseline)</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:32.28"></div></div><span class="zval num">32.3%</span></div></div>
-            <div class="zrow"><div class="zname">SPLADE<small>sparse neural</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:29.85"></div></div><span class="zval num">29.9%</span></div></div>
-            <div class="zrow"><div class="zname">BM25<small>keyword matching</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:29.71"></div></div><span class="zval num">29.7%</span></div></div>
+            <div class="zrow"><div class="zname">GritLM-7B<small>text matching</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:35.52"></div></div><span class="zval num">35.5%</span></div></div>
+            <div class="zrow"><div class="zname">Qwen3-Embedding-8B<small>text matching</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:32.51"></div></div><span class="zval num">32.5%</span></div></div>
+            <div class="zrow ref"><div class="zname">SPECTER2-Proximity<small>scientific text (baseline)</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:32.28"></div></div><span class="zval num">32.3%</span></div></div>
+            <div class="zrow"><div class="zname">SPLADE<small>learned keyword search</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:29.85"></div></div><span class="zval num">29.9%</span></div></div>
+            <div class="zrow"><div class="zname">BM25<small>keyword search</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:29.71"></div></div><span class="zval num">29.7%</span></div></div>
             <div class="zrow"><div class="zname">Linear-Proximity<small>trained on MUSES</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:29.57"></div></div><span class="zval num">29.6%</span></div></div>
             <div class="zrow pop"><div class="zname">Popularity<small>most-cited papers only</small></div><div class="zbar-cell"><div class="ztrack"><div class="zbar" style="--v:5.21"></div></div><span class="zval num">5.2%</span></div></div>
           </div>
@@ -895,11 +915,11 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
       </div>
 
       <div class="dumb-card">
-        <p class="chart-title">Own history vs. three peers in the same field</p>
-        <p class="chart-sub mono">Ranking quality across top 1,000 results (nDCG)</p>
+        <p class="chart-title">Own past papers vs. three colleagues in the same field</p>
+        <p class="chart-sub mono">How high the right papers rank (top 1,000 results)</p>
         <div class="leg-row">
-          <span><i style="background:var(--surface-raised);border:2px solid var(--ink-2)"></i>3 matched peers</span>
-          <span><i style="background:var(--bib)"></i>Own history</span>
+          <span><i style="background:var(--bg);border:2px solid var(--ink-2)"></i>3 matched colleagues</span>
+          <span><i style="background:var(--bib)"></i>Own past papers</span>
         </div>
         <div class="dumb-plot">
           <div class="dumb-grid" aria-hidden="true"><i style="--p:0%"></i><i style="--p:25%"></i><i style="--p:50%"></i><i style="--p:75%"></i><i style="--p:100%"></i></div>
@@ -919,6 +939,7 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
           </div>
           <div class="dumb-axis-wrap"><div class="ax-axis mono num"><span style="--p:0%">0.00</span><span style="--p:25%">0.04</span><span style="--p:50%">0.08</span><span style="--p:75%">0.12</span><span style="--p:100%">0.16</span></div></div>
         </div>
+        <p style="margin-top:0.75rem;font-size:0.76rem;color:var(--ink-2);line-height:1.45">Higher means the target references appear closer to the top of the ranked list (standard nDCG@1000 ranking score).</p>
       </div>
     </div>
   </div>
@@ -931,12 +952,12 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
   <div class="wrap">
     <div class="rule-kicker mono"><span>04 · Where history hits a wall</span></div>
     <h2 id="f2-title">Discovery drops for <span class="nw">first-time</span> citations—and 24 systems combined still miss 36–58%</h2>
-    <p class="prose">Resurfacing familiar papers is much easier than discovering unfamiliar ones. Removing works the researcher already cited drops survey discovery from <strong>50%</strong> to <strong>30%</strong>—a drop that repeats across all three evidence sources and deepens when coauthors’ citations are excluded too. Even pooling the top 100 results from <strong>all 24 systems</strong> still leaves <strong>36–58%</strong> of first-time cases unfound, and any single list surfaces an entry point rather than a full reading list.</p>
+    <p class="prose">Resurfacing familiar papers is much easier than discovering unfamiliar ones. Removing works the researcher already cited drops survey discovery from <strong>50%</strong> to <strong>30%</strong>—a drop that repeats across all three evidence sources and deepens when coauthors’ citations are excluded too. Even combining the top 100 recommendations from <strong>all 24 systems</strong> into one merged list still misses <strong>36–58%</strong> of first-time studies, and any single list surfaces an entry point rather than a full reading list.</p>
 
     <div class="ceiling-grid">
       <div>
         <p class="chart-title">Drop when removing already-cited papers</p>
-        <p class="chart-sub mono">% found in top 100 · SPECTER2 baseline</p>
+        <p class="chart-sub mono">% found in top 100 · Baseline system (SPECTER2)</p>
         <div class="leg-row">
           <span><i style="background:oklch(0.19 0.012 260 / 0.35)"></i>All citations</span>
           <span><i style="background:var(--ink)"></i>First-time</span>
@@ -979,7 +1000,7 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
         <p class="chart-sub mono">First-time targets · % found in top 100</p>
         <div class="leg-row">
           <span><i style="background:var(--ink)"></i>Best single system</span>
-          <span><i style="background:oklch(0.19 0.012 260 / 0.30)"></i>Added by pooling all 24</span>
+          <span><i style="background:oklch(0.19 0.012 260 / 0.30)"></i>Added by combining all 24</span>
         </div>
         <div class="pool-rows">
           <div style="--c:var(--bib)">
@@ -999,7 +1020,7 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
 
         <div class="scroll-x" style="margin-top:1.55rem" tabindex="0" role="region" aria-label="Entry points vs complete reading lists">
           <table class="plain">
-            <caption>Entry points vs. complete reading lists<span>First-time citations (134,314 papers) · SPECTER2 baseline</span></caption>
+            <caption>Entry points vs. complete reading lists<span>First-time citations (134,314 papers) · Baseline system</span></caption>
             <thead><tr><th scope="col">Measure</th><th class="num" scope="col">Top 10</th><th class="num" scope="col">Top 100</th><th class="num" scope="col">Top 1,000</th></tr></thead>
             <tbody>
               <tr><th scope="row">Papers with ≥1 new reference found</th><td class="num">21.48%</td><td class="num">32.28%</td><td class="num">51.86%</td></tr>
@@ -1019,7 +1040,7 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
   <div class="wrap">
     <div class="rule-kicker mono"><span>05 · What is missing—and what comes next</span></div>
     <h2 id="f3-title">Project clues narrow the gap in hindsight</h2>
-    <p class="prose">Why do 24 diverse systems still miss more than a third of unfamiliar targets? Because past publications cannot see the emerging project’s direction. Keeping the cutoff, candidate pool, and past papers identical, we add the finished paper’s <strong>title</strong>, then its <strong>abstract</strong>, in hindsight. For first-time targets, adding the title raises top-100 discovery by <strong>7–21 percentage points</strong>, and the abstract adds another <strong>10–12 points</strong>—gains that hold across neural and keyword systems even when the title and abstract never name the target paper.</p>
+    <p class="prose">Why do 24 diverse systems still miss more than a third of unfamiliar targets? Because past publications cannot see the emerging project’s direction. Keeping the cutoff, candidate pool, and past papers identical, we give the system two extra clues in hindsight: first the finished paper’s <strong>title</strong>, then its <strong>abstract</strong>. For first-time targets, adding the title raises top-100 discovery by <strong>7–21 percentage points</strong>, and the abstract adds another <strong>10–12 points</strong>—gains that hold across both neural and keyword systems even when the title and abstract never name the target paper.</p>
 
     <div class="seg-bar">
       <div class="seg" role="group" aria-label="Select system for hindsight comparison" id="hs-ret" hidden>
@@ -1086,7 +1107,7 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
   <div class="wrap">
     <div class="rule-kicker mono"><span>06 · Explore the benchmark</span></div>
     <h2 id="xp-heading">Explore all 24 systems</h2>
-    <p class="prose">Compare every tested system across all three evidence sources, target filters, and list sizes. Notice below that no single approach leads everywhere: on <strong>author reports</strong> (shown by default), a fine-tuned embedding model (Qwen3-LoRA) leads, whereas <strong>text embeddings</strong> (GritLM-7B) lead on bibliographies and <strong>citation networks</strong> (Personalized PageRank) lead on in-text mentions.</p>
+    <p class="prose">Compare every tested system across all three evidence sources, target filters, and list sizes. Notice below that no single approach leads everywhere: on <strong>author reports</strong> (shown by default), a system trained directly on MUSES (Qwen3-LoRA) leads, whereas <strong>text-matching models</strong> (GritLM-7B) lead on bibliographies and <strong>citation networks</strong> (Personalized PageRank) lead on in-text mentions.</p>
 
     <div class="xp-card" id="xp">
       <div class="xp-ctl" id="xp-ctl" hidden>
@@ -1125,10 +1146,10 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
       </div>
 
       <div class="leg-row" aria-label="Method family key">
-        <span><i style="background:var(--fam-dense)"></i>Text embeddings</span>
+        <span><i style="background:var(--fam-dense)"></i>Text matching</span>
         <span><i style="background:var(--fam-graph)"></i>Citation network</span>
         <span><i style="background:var(--fam-sup)"></i>Trained on MUSES</span>
-        <span><i style="background:var(--fam-lex)"></i>Keyword / sparse</span>
+        <span><i style="background:var(--fam-lex)"></i>Keyword search</span>
         <span><i style="background:var(--fam-pop)"></i>Popularity</span>
       </div>
 
@@ -1247,33 +1268,31 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
 
 <script>
 (function () {
-  // 1. Hero 2-Lever Interactive Task Stage
+  // 1. Hero Concrete Walkthrough Toggle (Legible Immediately on Load)
   var stage = document.getElementById('task');
   var taskCtls = document.getElementById('task-ctls');
-  var btnRev = document.getElementById('btn-reveal');
   var btnNew = document.getElementById('btn-new');
-  var futRefs = document.getElementById('future-refs');
+  var priorBadge = document.getElementById('prior-badge');
+  var priorNote = document.getElementById('prior-note');
   var taskStatus = document.getElementById('task-status');
-  var isRev = false, isNew = false;
+  var onlyNew = true;
   taskCtls.hidden = false;
 
   function renderTask() {
-    stage.classList.toggle('revealed', isRev);
-    stage.classList.toggle('only-new', isRev && isNew);
-    btnRev.setAttribute('aria-pressed', isRev);
-    btnNew.disabled = !isRev;
-    btnNew.setAttribute('aria-pressed', isNew);
-    futRefs.setAttribute('aria-hidden', !isRev);
-    if (!isRev) {
-      taskStatus.innerHTML = '<strong>Locked at cutoff:</strong> Ranked from past papers alone. Reveal the next paper’s references to score the list without reordering.';
-    } else if (!isNew) {
-      taskStatus.innerHTML = '<strong>All references:</strong> The next paper cites A, C, and E (ranks 1, 3, 5) plus X and Y (missed). Now exclude papers the researcher had already cited.';
+    stage.classList.toggle('only-new', onlyNew);
+    btnNew.setAttribute('aria-pressed', onlyNew);
+    if (onlyNew) {
+      priorBadge.textContent = 'excluded · already cited';
+      priorNote.textContent = 'Already cited earlier → excluded from primary score';
+      taskStatus.innerHTML = '<strong>Primary score (first-time only):</strong> Resurfacing an already-cited review (#1) does not count—only unfamiliar works like #3 count as discoveries, while #132 sits just outside the top 100.';
     } else {
-      taskStatus.innerHTML = '<strong>First-time citations (primary score):</strong> Paper A was already cited in an earlier paper and is excluded; only newly cited papers C and E count.';
+      priorBadge.textContent = 'hit · already cited';
+      priorNote.textContent = 'Already cited earlier → counted under all-citations score';
+      taskStatus.innerHTML = '<strong>Including already-cited papers:</strong> Both the previously cited review (#1) and the unfamiliar geometry paper (#3) count as top-100 hits; toggle back to score genuine discoveries only.';
     }
   }
-  btnRev.addEventListener('click', function () { isRev = !isRev; if (!isRev) isNew = false; renderTask(); });
-  btnNew.addEventListener('click', function () { isNew = !isNew; renderTask(); });
+  btnNew.addEventListener('click', function () { onlyNew = !onlyNew; renderTask(); });
+  renderTask();
 
   // 2. Author Survey 150-Square Reading-Depth Waffle (Tables 9 & 17)
   var kSeg = document.getElementById('k-seg');
