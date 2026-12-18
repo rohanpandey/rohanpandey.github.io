@@ -3,11 +3,12 @@
 > Search engines only help once you know what to ask. MUSES is an AI for Science and Knowledge Discovery for Science benchmark for query-free, profile-based scientific literature discovery, research ideation, and prospective literature retrieval—measuring how well systems can surface the papers that will shape a researcher's next study using only their past publications.
 
 - **Authors:** Rohan Pandey (UMass Amherst, VA Bedford Health Care), Sunjae Kwon (UMass Amherst, VA Bedford Health Care), Hong Yu (UMass Amherst, VA Bedford Health Care, UMass Lowell)
-- **Canonical paper (arXiv v3, 24 November 2026):** *MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper* — https://arxiv.org/abs/2609.00313 (PDF: https://arxiv.org/pdf/2609.00313). *(Supersedes earlier preprint title "MUSES: A Benchmark for Prospective Intellectual-Roots Retrieval".)*
+- **Venue:** Accepted at the **International Conference on Learning Representations (ICLR 2027)**
+- **Canonical paper:** *MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper* — https://arxiv.org/abs/2609.00313 (PDF: https://arxiv.org/pdf/2609.00313). *(Supersedes earlier preprint title "MUSES: A Benchmark for Prospective Intellectual-Roots Retrieval".)*
 - **Project homepage:** https://rohanpandey.github.io/muses/
 - **Availability status:** Code and data have **not yet been publicly released**.
 
-## Benchmark design (arXiv v3)
+## Benchmark design (ICLR 2027)
 
 - **Scale:** 1.04 million cases built from the Semantic Scholar Open Research Corpus (S2ORC), including 140,278 held-out test cases over a fixed pool of 2.33 million candidate papers (2.60 million candidates for the author survey).
 - **Task (query-free / profile-based recommendation):** Given only a researcher's earlier publications before a time cutoff, rank earlier candidate papers for their next paper. The next paper's title, abstract, text, coauthors, and references are withheld.
@@ -17,7 +18,7 @@
   3. **Author reports (1,633 evaluable cases / 2,295 replies across 57 journals):** Direct reports from corresponding authors naming earlier works that inspired their central hypothesis or method. Across 313 complete-reference surveyed papers, 89 of 839 (10.6%) author-named works were never cited in the bibliography; among cited author-endorsed works with citing text, only 124 of 1,640 (7.6%) were flagged as generative in the paper's prose.
 - **Target familiarity filters:** All citations (`Next`), first-time citations not previously cited by the researcher (`New`, primary metric), and citations also new to recent coauthors (`Isolated`).
 
-## Headline findings across 24 evaluated systems (arXiv v3)
+## Headline findings across 24 evaluated systems (ICLR 2027)
 
 - **Beats popularity across every family:** On first-time citations (`CiteNew`, N = 134,314), history-based retrievers place a newly cited work in the top 100 for 29.6–37.2% of cases, versus 5.2% for popularity.
 - **Signal is personal, not just topical:** Swapping a researcher's past publications for three topically matched peers while holding cutoff, candidates, and targets fixed drops ranking quality (nDCG@1000) by 6.4x on first-time citations (0.0993 vs. 0.0155, N = 130,171) and 7.5x on all citations.

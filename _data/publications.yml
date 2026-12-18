@@ -2,6 +2,29 @@
 # authors_more (optional): extra authors hidden behind a "+ N more" toggle; authors_last is shown after it.
 # badge (optional): small pill like "Under review" or "Oral".
 
+- title: "MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper"
+  thumb: /images/pubs/muses.png
+  thumb_alt: "From Figure 1 of the paper: a ranking built before the cutoff is compared with the next paper's references."
+  url: https://rohanpandey.github.io/muses/
+  authors: "<me>Rohan Pandey</me>, Sunjae Kwon, Hong Yu"
+  venue: ICLR
+  year: 2027
+  links:
+    - { label: Project page, url: "https://rohanpandey.github.io/muses/" }
+    - { label: arXiv, url: "https://arxiv.org/abs/2609.00313" }
+    - { label: PDF, url: "https://arxiv.org/pdf/2609.00313" }
+  bibtex: |
+    @inproceedings{pandey2027muses,
+      title         = {{MUSES}: Retrieving the Literature That Shapes a Researcher's Next Paper},
+      author        = {Pandey, Rohan and Kwon, Sunjae and Yu, Hong},
+      booktitle     = {International Conference on Learning Representations (ICLR)},
+      year          = {2027},
+      eprint        = {2609.00313},
+      archivePrefix = {arXiv},
+      primaryClass  = {cs.IR},
+      url           = {https://arxiv.org/abs/2609.00313}
+    }
+
 - title: "OverdoseMoE: A Multi-Expert Framework for Opioid Overdose Risk Prediction"
   thumb: /images/pubs/overdosemoe.png
   thumb_alt: "Schematic: a year of diagnosis codes feeds language-model experts of different sizes, whose weighted mix gives 180-day overdose risk."
@@ -22,29 +45,6 @@
       archivePrefix = {arXiv},
       primaryClass  = {cs.CL},
       url           = {https://arxiv.org/abs/2609.40108}
-    }
-
-- title: "MUSES: Retrieving the Literature That Shapes a Researcher's Next Paper"
-  thumb: /images/pubs/muses.png
-  thumb_alt: "From Figure 1 of the paper: a ranking built before the cutoff is compared with the next paper's references."
-  url: https://rohanpandey.github.io/muses/
-  authors: "<me>Rohan Pandey</me>, Sunjae Kwon, Hong Yu"
-  venue: arXiv preprint
-  year: 2026
-  badge: Under review
-  links:
-    - { label: Project page, url: "https://rohanpandey.github.io/muses/" }
-    - { label: arXiv, url: "https://arxiv.org/abs/2609.00313" }
-    - { label: PDF, url: "https://arxiv.org/pdf/2609.00313" }
-  bibtex: |
-    @misc{pandey2026muses,
-      title         = {{MUSES}: Retrieving the Literature That Shapes a Researcher's Next Paper},
-      author        = {Pandey, Rohan and Kwon, Sunjae and Yu, Hong},
-      year          = {2026},
-      eprint        = {2609.00313},
-      archivePrefix = {arXiv},
-      primaryClass  = {cs.IR},
-      url           = {https://arxiv.org/abs/2609.00313}
     }
 
 - title: "Predicting first-episode homelessness among US Veterans using longitudinal EHR data: time-varying models and social risk factors"
