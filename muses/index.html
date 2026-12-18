@@ -226,10 +226,9 @@ button:not(:disabled):active{transform:scale(0.96)}
 .hero-lede strong{color:var(--ink);font-weight:600}
 .hero-meta{border-inline-start:1px solid var(--rule);padding-inline-start:1.45rem;font-size:0.9rem;min-width:0}
 @media (max-width:900px){.hero-meta{border-inline-start:0;border-top:1px solid var(--rule);padding-inline-start:0;padding-top:1.15rem}}
-.venue-pill{
-  display:inline-flex;align-items:center;margin-bottom:0.55rem;padding:0.18rem 0.6rem;border-radius:99px;
-  font-size:0.72rem;font-weight:650;letter-spacing:0.055em;text-transform:uppercase;
-  background:var(--bib-soft);color:var(--bib);
+.venue-line{
+  font-size:0.78rem;font-weight:650;letter-spacing:0.06em;text-transform:uppercase;
+  color:var(--bib);margin-bottom:0.55rem;
 }
 .authors{font-weight:550;color:var(--ink);line-height:1.45}
 .authors a{color:inherit;text-decoration-color:var(--rule)}
@@ -686,11 +685,11 @@ footer.site-foot{border-top:1px solid var(--rule-strong);padding-block:1.85rem 2
 <div class="hero wrap">
   <div class="hero-grid">
     <div>
+      <p class="venue-line mono">Accepted at ICLR 2027</p>
       <h1>Retrieving the Literature That Shapes a Researcher’s Next Paper</h1>
       <p class="hero-lede">Search engines only help once you know what to ask. Before a new study has a title or search query, all a tool can see is what the scientist has already published. In <strong>MUSES</strong>, we feed a system <em>only</em> a researcher’s past papers (titles, abstracts, and references before a cutoff) to rank <strong>2.33 million older papers</strong>—then check whether the works that shaped their next paper appear near the top, <strong>excluding anything they had already cited.</strong></p>
     </div>
     <div class="hero-meta">
-      <span class="venue-pill mono">ICLR 2027</span>
       <p class="authors"><a href="https://rohanpandey.github.io/">Rohan Pandey</a><sup>1,2</sup>, <a href="https://soon91jae.github.io/">Sunjae Kwon</a><sup>1,2</sup>, <a href="https://www.cics.umass.edu/about/directory/hong-yu/">Hong Yu</a><sup>1,2,3</sup></p>
       <p class="affil"><span><sup>1</sup> UMass Amherst</span><span><sup>2</sup> VA Bedford Health Care</span><span><sup>3</sup> UMass Lowell</span></p>
       <div class="actions">
